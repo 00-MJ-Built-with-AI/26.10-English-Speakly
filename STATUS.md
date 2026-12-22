@@ -165,9 +165,9 @@
 - Use it in a sentence: write or say a sentence, AI feedback (`wordSentence` task). 73 tests.
 
 ## Words round 3 (2026-12-23)
-- Cards 1-1,000 are all hand-written now (packs 2-10 rewritten): one connected paragraph, the everyday meaning,
+- Cards 1-1,200 are all hand-written now (packs 2-12 rewritten): one connected paragraph, the everyday meaning,
   Arabic and an Arabic description. Sources: `scripts/words-src/pack-NN.txt`; `node scripts/build-words.mjs`
-  checks them and writes `public/words/`. Packs 11-50 are still the free Tatoeba/Wiktionary cards.
+  checks them and writes `public/words/`. Packs 13-50 are still the free Tatoeba/Wiktionary cards.
 - One pack of 100 at a time (`src/engine/wordPath.ts`): a pack is finished by its test (`/words/test/N`, 25 typed
   words, 80%) or once 80 of its words are known or learned. The test can be taken any time to skip ahead; after a
   pass, unseen words in the pack count as known. Later packs stay locked for new words.
@@ -189,7 +189,7 @@
 - HD voices on the user's Azure resource; phone-line filter on real Azure audio; car mode on a phone.
 - TOEFL items, writing scores, explanations, Arabic, plan checks and score-report reading with the real Claude API (test mode uses fixed
   samples); how close mock estimates are to real results.
-- Free word cards (words 1,001-5,000): meanings come from Wiktionary's sense order, so some are not the most common sense,
+- Free word cards (words 1,201-5,000): meanings come from Wiktionary's sense order, so some are not the most common sense,
   and some Tatoeba Arabic translations have typos.
 - Spending numbers against real Anthropic/Azure bills (Azure rates are editable estimates); the mic check
   thresholds on a real microphone.
