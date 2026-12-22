@@ -164,6 +164,21 @@
   `/words/hard` (write the hardest words again).
 - Use it in a sentence: write or say a sentence, AI feedback (`wordSentence` task). 73 tests.
 
+## Words round 3 (2026-12-23)
+- Cards 1-1,000 are all hand-written now (packs 2-10 rewritten): one connected paragraph, the everyday meaning,
+  Arabic and an Arabic description. Sources: `scripts/words-src/pack-NN.txt`; `node scripts/build-words.mjs`
+  checks them and writes `public/words/`. Packs 11-50 are still the free Tatoeba/Wiktionary cards.
+- One pack of 100 at a time (`src/engine/wordPath.ts`): a pack is finished by its test (`/words/test/N`, 25 typed
+  words, 80%) or once 80 of its words are known or learned. The test can be taken any time to skip ahead; after a
+  pass, unseen words in the pack count as known. Later packs stay locked for new words.
+- Fast session (`/words/learn`, `/words/review`): up to 15 reviews mixed with up to 10 new words, typed straight into
+  the gap; a missed word comes back 4 cards later; every answer is saved at once. It replaced the old
+  learn-then-multiple-choice flow.
+- Using words (`/words/usage`): 244 hand-written items (fix the mistake, choose the right word) on common mistakes of
+  Arabic speakers, with English and Arabic reasons, for words already met (`scripts/words-src/usage.txt`).
+- Words page: one Continue button (`nextStep`: reviews and new words, usage once a day, pack test); packs, other
+  practice and settings are folded away. Today has one Words item. 89 tests.
+
 ## Not verified yet
 - Real microphone, Azure pronunciation scores and voices, the Claude tutor, Firebase sign-in and sync:
   all need the keys from SETUP.md. First real run should be on Chrome with headphones.
@@ -174,8 +189,8 @@
 - HD voices on the user's Azure resource; phone-line filter on real Azure audio; car mode on a phone.
 - TOEFL items, writing scores, explanations, Arabic, plan checks and score-report reading with the real Claude API (test mode uses fixed
   samples); how close mock estimates are to real results.
-- Free word cards: meanings come from Wiktionary's sense order, so some are not the most common sense
-  (e.g. "wall"), and some Tatoeba Arabic translations have typos.
+- Free word cards (words 1,001-5,000): meanings come from Wiktionary's sense order, so some are not the most common sense,
+  and some Tatoeba Arabic translations have typos.
 - Spending numbers against real Anthropic/Azure bills (Azure rates are editable estimates); the mic check
   thresholds on a real microphone.
 

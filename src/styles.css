@@ -912,3 +912,33 @@ hr {
   background: var(--card);
   border: 1px solid var(--line);
 }
+
+/* Words: the answer is typed inside the sentence. */
+input[type='text'].gap-input {
+  display: inline-block;
+  min-width: 0;
+  padding: 0 4px;
+  border: none;
+  border-bottom: 2px solid var(--brand);
+  border-radius: 6px 6px 0 0;
+  background: var(--brand-soft);
+  font: inherit;
+  font-weight: 700;
+  text-align: center;
+}
+.usage-right:disabled {
+  opacity: 1;
+  background: var(--good-soft);
+  color: var(--good);
+  border-color: var(--good);
+}
+.usage-wrong:disabled {
+  opacity: 1;
+  background: var(--bad-soft);
+  color: var(--bad);
+  border-color: var(--bad);
+}
+.fold > summary {
+  cursor: pointer;
+  font-weight: 700;
+}

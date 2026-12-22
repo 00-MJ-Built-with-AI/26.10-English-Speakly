@@ -1,0 +1,100 @@
+sign|noun|The [sign] on the door says "Closed." There is another [sign] with the opening hours.|a board or picture that gives information|لافتة / علامة|لوحة أو رمز يعطي معلومة|to write your name on a paper (verb)=Sign here, please.=يوقّع
+type|noun|What [type] of phone do you have? This [type] is good for photos.|a group of things that are alike|نوع|صنف من الأشياء المتشابهة|to write on a keyboard (verb)=She types fast.=يكتب على لوحة المفاتيح
+price|noun|The [price] of this bag is too high. Ask the seller for a better [price].|how much money something costs|سعر|المبلغ المطلوب لشراء الشيء|
+pass|verb|I hope I [pass] the exam. My friend [passed] it on her first try.|to succeed in a test|ينجح|فعل يعني تجاوز الاختبار بنجاح|to go by something=We passed the school.=يمرّ بـ;to give with your hand=Pass me the bread.=يناول
+sell|verb|They [sell] fresh fish at this shop. By noon, they have usually [sold] everything.|to give something for money|يبيع|فعل يعني إعطاء الشيء مقابل المال|
+human|adjective|The [human] body needs sleep. It is a [human] mistake to think we can live without it.|relating to people|بشري / إنساني|صفة لما يخص الإنسان|
+ago|adverb|I moved here three years [ago]. A long time [ago], this street was a river.|before now|قبل / منذ|تدل على مدة مضت قبل الآن|
+social|adjective|Lunch is a [social] time in our office. My shy friend finds [social] events difficult.|relating to people being together|اجتماعي|صفة لما يخص العلاقات بين الناس|
+rate|noun|Her heart [rate] was high after the run. The [rate] went down when she rested.|how fast or how often something happens|معدل|سرعة حدوث الشيء أو عدد مرات تكراره|
+easy|adjective|The first question was [easy]. The last one looked [easy] too, but it took me an hour.|not difficult|سهل|صفة لما لا يحتاج إلى جهد كبير|
+walk|verb|I [walk] to work every day. On nice evenings, I [walk] home along the river.|to move on foot|يمشي|فعل يعني السير على القدمين|
+spend|verb|We [spent] a week in the mountains. I [spent] too much money on gifts there.|to use money or time|ينفق / يقضي|فعل يعني استخدام المال أو الوقت|
+million|number|The city has two [million] people. A [million] of them take the metro each day.|1,000,000|مليون|العدد 1,000,000|
+half|noun|I ate [half] of the sandwich. The other [half] is in the fridge for you.|one of two equal parts|نصف|واحد من جزأين متساويين|
+often|adverb|I [often] forget my keys. How [often] do you have to call your wife?|many times|غالبًا / كثيرًا|تدل على تكرار الأمر مرات كثيرة|
+vote|verb|We [voted] for a new class leader. Everyone who [voted] got a small sticker.|to choose someone or something in an election|يصوّت|فعل يعني اختيار شخص أو رأي في انتخاب|
+sound|noun|I love the [sound] of rain. It is the only [sound] that helps me sleep.|something you hear|صوت|ما تسمعه الأذن|to seem when heard (verb)=That sounds good.=يبدو
+view|noun|The [view] from our window is beautiful. On clear days, you can enjoy a [view] of the sea.|what you can see from a place|منظر|ما تراه من مكان معين|an opinion=In my view, he is right.=رأي
+boy|noun|The [boy] kicked the ball over the wall. A second [boy] climbed up to get it.|a male child|ولد|طفل ذكر|
+research|noun|She does [research] on sleep. Her [research] shows that phones keep us awake.|careful study to find new facts; it has no plural|بحث علمي|دراسة منظمة للوصول إلى معلومات جديدة|
+okay|adjective|Are you [okay]? You fell hard. It's [okay] to sit down for a minute.|all right; acceptable|بخير / لا بأس|كلمة تدل على أن الأمر مقبول أو جيد|
+song|noun|This [song] reminds me of my childhood. My father sang the [song] in the car.|music with words that you sing|أغنية|كلمات تُغنّى مع الموسيقى|
+south|noun|Birds fly [south] in winter. We live in the [south], so we see thousands of them.|the direction opposite north|جنوب|الجهة المقابلة للشمال|
+true|adjective|Is it [true] that you are moving? Yes, it's [true]; we leave next month.|correct; based on facts|صحيح / حقيقي|صفة لما يوافق الواقع|
+begin|verb|The film [begins] at eight. When it [began], the room became silent.|to start|يبدأ|فعل يعني الشروع في الشيء|
+eat|verb|We usually [eat] dinner at seven. Last night we [ate] at ten, because the power was out.|to put food in your mouth and swallow it|يأكل|فعل يعني تناول الطعام|
+history|noun|I enjoy reading about the [history] of my city. Its [history] goes back two thousand years.|events of the past|تاريخ|أحداث الماضي ودراستها|
+bit|noun|Can you wait a [bit]? I'm a [bit] tired, and I need to sit down.|a small amount|قليل / قطعة صغيرة|مقدار صغير من الشيء|
+process|noun|Making cheese is a slow [process]. The whole [process] takes about three months.|a number of steps that lead to a result|عملية|خطوات متتابعة تؤدي إلى نتيجة|
+wrong|adjective|I took the [wrong] bus this morning. It was the [wrong] day to be late.|not correct|خاطئ|صفة لما ليس صحيحًا|
+cover|verb|[Cover] the food so it stays warm. Snow [covered] the whole village last night.|to put something over something else|يغطي|فعل يعني وضع شيء فوق شيء آخر|
+air|noun|The [air] in the mountains is clean. Open the door and let some fresh [air] in.|what we breathe|هواء|ما نتنفسه ويحيط بنا|
+short|adjective|I gave a [short] talk at work. It was so [short] that nobody had time to sleep.|not long or not tall|قصير|صفة لما قلّ طوله أو مدته|
+art|noun|My daughter loves [art] and draws every day. Her [art] covers our kitchen wall.|painting, drawing and other creative work|فن|أعمال إبداعية مثل الرسم والنحت|
+almost|adverb|Dinner is [almost] ready. I [almost] burned the rice, but I saved it in time.|nearly|تقريبًا / كاد|تدل على قرب حدوث الأمر أو اكتماله|
+several|determiner|I called you [several] times. There were [several] messages from your mother too.|more than two, but not many|عدة|تدل على عدد أكثر من اثنين وليس كبيرًا|
+present|noun|I bought a [present] for my niece. She opened the [present] before the party began.|a gift|هدية|شيء تعطيه لشخص في مناسبة|now, the time that is happening=Live in the present.=الحاضر;to show or give to people (verb)=She presented her idea.=يقدّم
+star|noun|There wasn't a single [star] in the sky. Later one bright [star] appeared above the hill.|a bright point of light in the night sky|نجمة|جسم مضيء يظهر في السماء ليلًا|a famous person=She is a film star.=نجم مشهور
+project|noun|Our school [project] is about water. We have two weeks to finish the [project].|a planned piece of work|مشروع|عمل مخطط له هدف محدد|
+action|noun|We need [action], not more words. Her quick [action] saved the boy's life.|something that is done|فعل / تصرف|ما يقوم به الإنسان لتحقيق أمر ما|
+pretty|adjective|What a [pretty] garden! The roses look so [pretty] in the morning light.|nice to look at|جميل|صفة لما يسرّ النظر إليه|quite (adverb)=It's pretty cold today.=إلى حد ما
+building|noun|My office is in a tall [building]. The [building] has thirty floors and one slow lift.|a structure with walls and a roof|مبنى|بناء له جدران وسقف|
+low|adjective|The shelf is too [low]; I hit my knee on it. The price was [low] too, so I kept it.|near the ground; less than normal|منخفض|صفة لما قلّ ارتفاعه أو مقداره|
+account|noun|I opened a bank [account] yesterday. You can see your [account] on your phone.|an arrangement with a bank or website|حساب|سجل باسمك في بنك أو موقع|
+nice|adjective|She is always [nice] to new students. It was [nice] of her to show us the school.|kind; pleasant|لطيف|صفة لمن يعامل الناس بود أو لما هو سار|
+rule|noun|The first [rule] of the pool is no running. My son broke that [rule] on the first day.|something that tells you what you can or can't do|قاعدة|ما يحدد المسموح والممنوع|
+cut|verb|[Cut] the bread into thin pieces. I [cut] my finger the last time I did it.|to divide or open something with a sharp tool|يقطع|فعل يعني فصل الشيء بأداة حادة|
+miss|verb|I [miss] my family when I travel. I also [missed] my flight once, and I was happy to stay.|to feel sad because someone is not there; to not catch|يشتاق إلى / يفوته|فعل يعني الشعور بغياب شخص أو عدم اللحاق بشيء|
+along|preposition|We walked [along] the beach at sunset. There are small cafés all [along] the road.|from one end toward the other|على طول|حرف يدل على السير بمحاذاة الشيء|
+anyone|pronoun|Is [anyone] at home? I knocked twice, but I didn't hear [anyone].|any person|أي شخص|ضمير يُستخدم في السؤال والنفي عن الأشخاص|
+happy|adjective|The children were [happy] to see snow. I am always [happy] when they are.|feeling good and pleased|سعيد|صفة لمن يشعر بالسرور|
+note|noun|He left a [note] on the fridge. The [note] said, "Gone to buy milk."|a short written message|ملاحظة|رسالة قصيرة مكتوبة|
+street|noun|Our [street] is quiet at night. There are orange trees on both sides of the [street].|a road in a town with buildings|شارع|طريق في المدينة على جانبيه مبانٍ|
+build|verb|They are [building] a new bridge. It took ten years to [build] the old one.|to make something by putting parts together|يبني|فعل يعني إنشاء الشيء من أجزاء|
+save|verb|The doctor [saved] my father's life. Since then, I [save] money to help the hospital.|to keep someone safe; to keep something for later|ينقذ / يوفّر|فعل يعني إبعاد الخطر عن شخص أو ادخار الشيء|
+break|verb|Be careful not to [break] the glass. I [broke] two of them last week.|to make something separate into pieces|يكسر|فعل يعني فصل الشيء إلى قطع|a short rest (noun)=Let's take a break.=استراحة
+probably|adverb|He is [probably] at work now. He will [probably] call you when he sees the message.|very likely|على الأرجح|تدل على أن الأمر مرجح الحدوث|
+experience|noun|She has ten years of [experience] as a nurse. Her [experience] helps her stay calm.|knowledge you get from doing something|خبرة / تجربة|ما تتعلمه من القيام بالأمر|
+land|noun|After ten days at sea, they saw [land]. The [land] was green and full of birds.|the part of the earth that is not water|أرض / يابسة|الجزء من الأرض الذي لا يغطيه الماء|to come down from the air (verb)=The plane landed late.=يهبط
+learn|verb|I want to [learn] how to swim. My grandmother [learned] at sixty, so I still have time.|to get knowledge or a skill|يتعلم|فعل يعني اكتساب معرفة أو مهارة|
+heart|noun|My [heart] was beating fast before the speech. The doctor says I have a strong [heart].|the part of the body that pumps blood|قلب|العضو الذي يضخ الدم في الجسم|
+phone|noun|My [phone] rang during the lesson. I had forgotten to turn the [phone] off.|a device for calling people|هاتف|جهاز تتحدث به مع الآخرين عن بعد|
+lie|verb|I like to [lie] on the grass and look at the clouds. My dog [lies] next to me and sleeps.|to be flat on a surface|يستلقي|فعل يعني التمدد على سطح|to say something that is not true=Don't lie to me.=يكذب;something untrue (noun)=That is a lie.=كذبة
+international|adjective|She works at an [international] school. There are [international] students from forty countries.|between or from many countries|دولي|صفة لما يخص أكثر من دولة|
+past|noun|In the [past], people wrote letters. My grandfather still talks about the [past] with a smile.|the time before now|الماضي|الزمن الذي سبق الآن|
+possible|adjective|Is it [possible] to change my ticket? Yes, but it is only [possible] before noon.|able to happen or be done|ممكن|صفة لما يستطاع فعله أو يمكن حدوثه|
+example|noun|Can you give me an [example]? One [example] often helps more than a long rule.|something that shows what you mean|مثال|ما يُذكر لتوضيح الفكرة|
+film|noun|We saw a [film] about two brothers. The [film] was so sad that I needed a tissue.|a story in moving pictures|فيلم|قصة تُعرض بالصور المتحركة|
+expect|verb|I [expect] the package tomorrow. I didn't [expect] it to come so soon.|to think something will happen|يتوقع|فعل يعني الاعتقاد بأن الأمر سيحدث|
+soon|adverb|Dinner will be ready [soon]. Come home [soon], or your brother will eat it all.|in a short time from now|قريبًا|تدل على وقت قصير من الآن|
+claim|verb|He [claims] that he saw a lion in the park. Nobody else [claims] to have seen it.|to say something is true without proof|يزعم / يدّعي|فعل يعني القول بصحة أمر دون دليل|
+require|verb|This job [requires] good English. It also [requires] you to travel twice a month.|to need something|يتطلب|فعل يعني أن الشيء ضروري|
+picture|noun|She drew a [picture] of our house. I put the [picture] on my desk at work.|a drawing, painting or photo|صورة|رسم أو صورة تمثل شيئًا|
+due|adjective|The homework is [due] on Monday. My library books are [due] the same day.|expected or needed at a certain time|مستحق / مطلوب تسليمه|صفة لما حان موعده أو يجب تقديمه|due to: because of=The delay was due to rain.=بسبب
+series|noun|I'm watching a [series] about doctors. Each part of the [series] is an hour long.|a number of things that come one after another|سلسلة / مسلسل|أشياء أو حلقات متتابعة|
+special|adjective|Today is a [special] day: our anniversary. I cooked a [special] dinner for two.|different from normal, and better|خاص / مميز|صفة لما يختلف عن المعتاد|
+attack|verb|The dog [attacked] a man in the street. It only [attacks] when it is afraid.|to try to hurt someone|يهاجم|فعل يعني محاولة إيذاء الآخر|
+son|noun|Their [son] is learning to drive. He is their only [son], so they worry a lot.|someone's male child|ابن|الولد الذكر بالنسبة لوالديه|
+appear|verb|The moon [appeared] from behind the clouds. A second light [appeared] on the water.|to start to be seen|يظهر|فعل يعني أن يصبح الشيء مرئيًا|
+site|noun|The builders arrive at the [site] at seven. Visitors to the [site] must wear a hard hat.|a place where something is or happens|موقع|المكان الذي يوجد فيه الشيء أو يحدث فيه عمل|a website=The site is down.=موقع إلكتروني
+future|noun|She wants to be a pilot in the [future]. We can't see the [future], but we can plan.|the time that will come|المستقبل|الزمن الذي سيأتي|
+development|noun|Good food is important for a child's [development]. The [development] of speech takes years.|growth or change over time|تطور / نمو|تغيّر الشيء ونموه مع الوقت|
+answer|verb|Nobody [answered] the phone. If they don't [answer] today, I will go to their office.|to reply|يجيب|فعل يعني الرد على سؤال أو اتصال|a reply (noun)=That is the right answer.=إجابة
+final|adjective|This is your [final] chance to join. The [final] list closes at midnight.|last; coming at the end|نهائي / أخير|صفة لما يأتي في النهاية|
+data|noun|We collected [data] about the weather. The [data] shows that summers are getting hotter.|facts and numbers for study|بيانات|حقائق وأرقام تُجمع للدراسة|
+north|noun|The wind comes from the [north]. It is much colder in the [north] of the country.|the direction opposite south|شمال|الجهة المقابلة للجنوب|
+morning|noun|I drink coffee every [morning]. This [morning] I forgot, and now my head hurts.|the early part of the day|صباح|أول النهار|
+police|noun|Someone called the [police] after the accident. The [police] were there in five minutes.|the people who protect others and stop crime|الشرطة|من يحفظون الأمن ويمنعون الجريمة|
+field|noun|Cows were eating grass in the [field]. We walked across the [field] to reach the river.|an area of open land|حقل|أرض واسعة تُزرع أو ترعى فيها الحيوانات|an area of study or work=She is famous in her field.=مجال
+bank|noun|I need to go to the [bank] before it closes. The [bank] is always busy on Sundays.|a place that keeps and lends money|بنك / مصرف|مؤسسة تحفظ المال وتقرضه|the land beside a river=We sat on the bank.=ضفة
+pick|verb|[Pick] a card, any card. I [picked] the red one and lost the game.|to choose; to take a fruit or flower|يختار / يقطف|فعل يعني انتقاء الشيء أو قطفه|
+red|adjective|His face was [red] after the race. He drank water and wiped it with a [red] towel.|the color of blood|أحمر|لون الدم|
+third|adjective|We live on the [third] floor. This is the [third] time the lift has stopped working.|coming after the second|ثالث|صفة لما يأتي بعد الثاني|
+position|noun|Sit in a good [position] when you work. If your [position] is bad, your back will hurt.|the place or way in which something is|وضع / موضع|مكان الشيء أو طريقة وجوده|a job=She applied for the position.=منصب
+moment|noun|Wait a [moment], please. In that [moment], I knew that she was right.|a very short time|لحظة|مدة قصيرة جدًا من الزمن|
+source|noun|The river is the town's only [source] of water. If the [source] dries up, people must leave.|where something comes from|مصدر|المكان أو الشيء الذي يأتي منه غيره|
+remain|verb|Please [remain] in your seats. Only one passenger [remained] standing.|to stay|يبقى|فعل يعني عدم التغير أو عدم المغادرة|
+clear|adjective|The water is so [clear] that you can see the fish. Your answer was [clear] too; thank you.|easy to see through or understand|صافٍ / واضح|صفة لما يسهل رؤيته أو فهمه|
+strong|adjective|You need [strong] arms to climb this wall. The rope is [strong] enough to hold us both.|having a lot of power|قوي|صفة لمن أو لما لديه قوة|
+chance|noun|This is a good [chance] to practice your English. Take the [chance] before it is gone.|a time when you can do something|فرصة|وقت مناسب لفعل شيء|how possible something is=There is a chance of rain.=احتمال

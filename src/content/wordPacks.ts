@@ -1,9 +1,22 @@
 /** Loads the written word packs from /words (cached by the service worker once opened). */
+import type { UsageItem } from '../engine/wordPath.ts';
 import { packOf, PACK_SIZE, type WordCard } from '../engine/words.ts';
 
 const packs = new Map<number, Promise<WordCard[]>>();
 let manifest: Promise<Set<number>> | undefined;
 let list: Promise<string[]> | undefined;
+let usage: Promise<UsageItem[]> | undefined;
+
+/** Word-usage exercises for the first 1,000 words. */
+export function loadUsage(): Promise<UsageItem[]> {
+  usage ??= fetch('/words/usage.json')
+    .then((r) => (r.ok ? (r.json() as Promise<UsageItem[]>) : []))
+    .catch(() => {
+      usage = undefined;
+      return [];
+    });
+  return usage;
+}
 
 /** The 5,000 words in frequency order (index 0 = rank 1). */
 export function wordList(): Promise<string[]> {

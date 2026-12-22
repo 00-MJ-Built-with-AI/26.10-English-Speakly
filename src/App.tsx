@@ -32,7 +32,8 @@ import { QuestionBank } from './ui/toefl/Bank.tsx';
 import { FacultyEmailPage, KaustHome, PitchPage, SeminarPage, SopPage } from './ui/pages/Kaust.tsx';
 import { TrackerPage } from './ui/pages/KaustTracker.tsx';
 import { GoLive } from './ui/pages/GoLive.tsx';
-import { WordPack, WordsHome, WordsLearn, WordsReview } from './ui/pages/Words.tsx';
+import { WordPack, WordsHome } from './ui/pages/Words.tsx';
+import { PackTest, UsagePractice, WordsSession } from './ui/pages/WordSession.tsx';
 import { HardWords, ListenWrite, QuickScan, WordStats } from './ui/pages/WordsMore.tsx';
 import { Backup } from './ui/pages/Backup.tsx';
 import { ProgressPage } from './ui/pages/Progress.tsx';
@@ -314,7 +315,7 @@ function Shell() {
       break;
     case 'words': {
       const pack = Number(route.query.get('pack')) || undefined;
-      page = b === 'learn' ? <WordsLearn key={pack ?? 0} pack={pack} /> : b === 'review' ? <WordsReview /> : b === 'scan' ? <QuickScan /> : b === 'listen' ? <ListenWrite /> : b === 'stats' ? <WordStats /> : b === 'hard' ? <HardWords /> : b === 'pack' && c ? <WordPack key={c} pack={Number(c)} /> : <WordsHome />;
+      page = b === 'learn' ? <WordsSession key={pack ?? 0} pack={pack} /> : b === 'review' ? <WordsSession key="review" reviewOnly /> : b === 'usage' ? <UsagePractice /> : b === 'test' ? <PackTest key={c} pack={Number(c)} /> : b === 'scan' ? <QuickScan /> : b === 'listen' ? <ListenWrite /> : b === 'stats' ? <WordStats /> : b === 'hard' ? <HardWords /> : b === 'pack' && c ? <WordPack key={c} pack={Number(c)} /> : <WordsHome />;
       break;
     }
     case 'backup':

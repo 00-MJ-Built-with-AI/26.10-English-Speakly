@@ -43,6 +43,14 @@ export interface WordsData {
   history?: Record<string, number>;
   /** Bring recent words into tutor conversations (default on). */
   tutorWords?: boolean;
+  /** Packs finished with the pack test. */
+  packsDone?: Record<string, { date: string; score: number }>;
+  /** Usage practice, by item. */
+  usage?: Record<string, WordState>;
+  /** The last day usage practice was finished (YYYY-MM-DD). */
+  usageDay?: string;
+  /** Don't read the sentence aloud after each answer. */
+  quiet?: boolean;
 }
 
 export const emptyWords = (): WordsData => ({ daily: 20, items: {}, today: { date: '', n: 0 } });
@@ -103,9 +111,22 @@ export const seenInPack = (items: WordsData['items'], pack: number) => {
 
 export const plainText = (paragraph: string) => paragraph.replace(/\*\*/g, '');
 
+/** Splits a paragraph into sentences; "Mr." and "Dr." don't end one. */
+export function sentencesOf(paragraph: string): string[] {
+  const out: string[] = [];
+  let joinNext = false;
+  for (const raw of paragraph.match(/.+?[.!?]+["\u201d]?(?=\s|$)|.+$/g) ?? [paragraph]) {
+    const s = raw.trim();
+    if (joinNext) out[out.length - 1] += ` ${s}`;
+    else out.push(s);
+    joinNext = /\b(mr|mrs|ms|dr)(\*\*)?\.$/i.test(s);
+  }
+  return out;
+}
+
 /** The first sentence that contains the marked word, for reading aloud. */
 export function keySentence(paragraph: string): string {
-  const sentences = paragraph.match(/[^.!?]+[.!?]+/g) ?? [paragraph];
+  const sentences = sentencesOf(paragraph);
   return plainText((sentences.find((s) => s.includes('**')) ?? sentences[0]).trim());
 }
 
@@ -162,7 +183,7 @@ export function makeQuestion(card: WordCard, pool: WordCard[], turn = 0): QuizQu
 
 /** The first sentence with the marked word, split around it: the gap the learner types into. */
 export function gapSentence(card: WordCard): { before: string; answer: string; after: string } {
-  const sentences = card.paragraph.match(/[^.!?]+[.!?]+/g) ?? [card.paragraph];
+  const sentences = sentencesOf(card.paragraph);
   const s = (sentences.find((x) => x.includes('**')) ?? card.paragraph).trim();
   const m = s.match(/^(.*?)\*\*([^*]+)\*\*(.*)$/);
   if (!m) return { before: '', answer: card.word, after: '' };

@@ -1,49 +1,41 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { availablePacks, loadCards, loadPack } from '../../content/wordPacks.ts';
-import { dateKey } from '../../engine/progress.ts';
+import { availablePacks, loadPack } from '../../content/wordPacks.ts';
 import { wordAccuracy } from '../../engine/text.ts';
+import { currentPack, learnedToday, packDone, packOpen } from '../../engine/wordPath.ts';
 import {
-  dueRanks,
+  checkWritten,
+  dayNumber,
   emptyWords,
-  gradeWord,
-  KNOWN,
+  gapSentence,
   keySentence,
-  makeQuestion,
-  MILESTONES,
-  nextNew,
+  KNOWN,
   packRange,
   PACKS,
   PACK_SIZE,
   plainText,
   seenInPack,
-  seenUpTo,
-  TOTAL_WORDS,
+  spelled,
   wordCounts,
-  type QuizQuestion,
   type WordCard,
   type WordsData,
-  checkWritten,
-  gapSentence,
-  spelled,
   type WriteResult,
 } from '../../engine/words.ts';
 import { go, href } from '../../lib/router.ts';
 import { useApp } from '../../lib/store.tsx';
 import { Icon } from '../components/Icon.tsx';
-import { MicControl, ScoreChips, useElapsed, useListen, useSpeak, WordScores } from '../components/speaking.tsx';
+import { MicControl, ScoreChips, useListen, useSpeak, WordScores } from '../components/speaking.tsx';
 import type { Assessment } from '../../speech/index.ts';
 import type { WordSentence } from '../../../shared/kaust.ts';
 import { aiTask } from '../../lib/api.ts';
-import { applyFix, noteLearned, noteMiss } from '../../engine/wordStats.ts';
+import { applyFix } from '../../engine/wordStats.ts';
+import { ContinueButton, packName } from './WordSession.tsx';
 
 export function useWords(): [WordsData, (fn: (w: WordsData) => void) => void] {
   const { user, update } = useApp();
   return [user.words ?? emptyWords(), (fn) => update((u) => fn((u.words ??= emptyWords())))];
 }
 
-const learnedToday = (w: WordsData) => (w.today.date === dateKey() ? w.today.n : 0);
-
-function usePacks(): Set<number> | null {
+export function usePacks(): Set<number> | null {
   const [p, setP] = useState<Set<number> | null>(null);
   useEffect(() => {
     availablePacks().then(setP);
@@ -51,59 +43,68 @@ function usePacks(): Set<number> | null {
   return p;
 }
 
-/** Progress, milestones, today's goal and all 50 packs. */
+/** The current pack, one Continue button, and everything else folded away. */
 export function WordsHome() {
   const [w, set] = useWords();
   const packs = usePacks();
   const counts = wordCounts(w.items);
-  const due = dueRanks(w.items).length;
+  const pack = currentPack(w);
+  const finished = Array.from({ length: PACKS }, (_, k) => k + 1).filter((p) => packDone(w, p)).length;
   const today = learnedToday(w);
-  const ready = packs ? packs.size * PACK_SIZE : 0;
-  const unseenLeft = packs ? nextNew(w.items, 1, packs).length > 0 : false;
-  const next = MILESTONES.find((m) => seenUpTo(w.items, m) < m) ?? TOTAL_WORDS;
+  const inPack = pack ? seenInPack(w.items, pack) : PACK_SIZE;
   return (
     <div className="stack">
       <h1>5,000 most used words</h1>
-      <p className="muted" style={{ margin: 0 }}>
-        In order of how often English uses them. Each word comes with example sentences and its meaning in English and Arabic.
-      </p>
-      {packs && packs.size < PACKS && (
-        <div className="banner">
-          {ready.toLocaleString()} of {TOTAL_WORDS.toLocaleString()} words are ready. The other packs appear here once they have been written.
-        </div>
-      )}
       <div className="card stack">
         <div className="spread">
+          <h2 style={{ margin: 0 }}>{pack ? `Words ${packName(pack)}` : 'All packs finished'}</h2>
+          <span className="small muted">
+            Today: {today} of {w.daily} new
+          </span>
+        </div>
+        {pack && (
           <div>
-            <div className="section-title">Today</div>
-            <b style={{ fontSize: '1.5rem' }}>
-              {today} / {w.daily}
-            </b>{' '}
-            <span className="muted">new words</span>
+            <div className="bar">
+              <span style={{ width: `${(inPack / PACK_SIZE) * 100}%` }} />
+            </div>
+            <div className="small muted" style={{ marginTop: 6 }}>
+              {inPack} of {PACK_SIZE} words studied, then a short test opens the next 100
+            </div>
           </div>
-          <label className="row small">
-            <span className="muted">Daily goal</span>
-            <select value={w.daily} onChange={(e) => set((x) => (x.daily = Number(e.target.value)))} style={{ width: 'auto' }}>
-              {[10, 20, 30, 40, 50].map((n) => (
-                <option key={n} value={n}>
-                  {n}
-                </option>
-              ))}
-            </select>
-          </label>
+        )}
+        <ContinueButton />
+        {pack && inPack < PACK_SIZE && (
+          <a className="small" href={href(`/words/test/${pack}`)}>
+            Already know these words? Take the test and skip ahead
+          </a>
+        )}
+      </div>
+      <details className="card fold">
+        <summary>All packs ({finished} of {PACKS} finished)</summary>
+        <p className="small muted">
+          {counts.known} known · {counts.learning} in review · {counts.learned} learned
+        </p>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(92px, 1fr))', gap: 8 }}>
+          {Array.from({ length: PACKS }, (_, k) => k + 1).map((p) => {
+            const done = packDone(w, p);
+            const open = packOpen(w, p);
+            return (
+              <a key={p} className="soft small" href={href(`/words/pack/${p}`)} style={{ textDecoration: 'none', color: 'inherit', padding: 8, opacity: open ? 1 : 0.6, outline: p === pack ? '2px solid var(--brand)' : undefined }}>
+                <b>{packName(p)}</b>
+                <div className={done ? '' : 'muted'} style={done ? { color: 'var(--good)' } : undefined}>
+                  {done ? '✓ finished' : open ? `${seenInPack(w.items, p)}/100` : <Icon name="lock" size={12} />}
+                </div>
+              </a>
+            );
+          })}
         </div>
-        <div className="bar">
-          <span style={{ width: `${Math.min(100, (today / w.daily) * 100)}%`, background: today >= w.daily ? 'var(--good)' : undefined }} />
-        </div>
-        <div className="row">
-          <button className="btn primary" onClick={() => go('/words/learn')} disabled={!unseenLeft}>
-            <Icon name="book" size={16} /> {today >= w.daily ? 'Learn more words' : 'Learn new words'}
-          </button>
-          <button className={`btn ${due ? 'primary' : ''}`} onClick={() => go('/words/review')} disabled={!due}>
-            <Icon name="repeat" size={16} /> Review ({due})
-          </button>
-        </div>
-        <div className="row">
+      </details>
+      <details className="card fold">
+        <summary>More practice</summary>
+        <div className="row" style={{ marginTop: 12 }}>
+          <a className="btn small" href={href('/words/usage')}>
+            <Icon name="check" size={14} /> Using words correctly
+          </a>
           <a className="btn small" href={href('/words/scan')}>
             <Icon name="bolt" size={14} /> Quick scan: mark words you know
           </a>
@@ -114,67 +115,31 @@ export function WordsHome() {
             <Icon name="chart" size={14} /> Your words and hardest words
           </a>
         </div>
-        <label className="row small">
-          <input type="checkbox" checked={w.tutorWords !== false} onChange={(e) => set((x) => (x.tutorWords = e.target.checked))} />
-          <span>The AI tutor uses my new words in conversations (words I use count as reviewed)</span>
-        </label>
-      </div>
-      <div className="card stack">
-        <div className="spread">
-          <h3 style={{ margin: 0 }}>Milestones</h3>
-          <span className="small muted">
-            {counts.known} known · {counts.learning} in review · {counts.learned} learned
-          </span>
+      </details>
+      <details className="card fold">
+        <summary>Settings</summary>
+        <div className="stack small" style={{ marginTop: 12 }}>
+          <label className="row">
+            <span>New words a day</span>
+            <select value={w.daily} onChange={(e) => set((x) => (x.daily = Number(e.target.value)))} style={{ width: 'auto' }}>
+              {[10, 20, 30, 40, 50].map((n) => (
+                <option key={n} value={n}>
+                  {n}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label className="row">
+            <input type="checkbox" checked={!w.quiet} onChange={(e) => set((x) => (x.quiet = !e.target.checked))} />
+            <span>Read the sentence aloud after each answer</span>
+          </label>
+          <label className="row">
+            <input type="checkbox" checked={w.tutorWords !== false} onChange={(e) => set((x) => (x.tutorWords = e.target.checked))} />
+            <span>The AI tutor uses my new words in conversations (words I use count as reviewed)</span>
+          </label>
         </div>
-        <div>
-          <div className="spread small">
-            <b>Next milestone: {next.toLocaleString()} words</b>
-            <span className="muted">
-              {seenUpTo(w.items, next) - (next - PACK_SIZE) > 0 ? seenUpTo(w.items, next) - (next - PACK_SIZE) : 0} / {PACK_SIZE}
-            </span>
-          </div>
-          <div className="bar">
-            <span style={{ width: `${(Math.max(0, seenUpTo(w.items, next) - (next - PACK_SIZE)) / PACK_SIZE) * 100}%` }} />
-          </div>
-        </div>
-        <div>
-          <div className="spread small">
-            <span>All {TOTAL_WORDS.toLocaleString()} words</span>
-            <span className="muted">{counts.seen.toLocaleString()}</span>
-          </div>
-          <div className="bar">
-            <span style={{ width: `${(counts.seen / TOTAL_WORDS) * 100}%` }} />
-          </div>
-        </div>
-        <div className="small muted">{MILESTONES.filter((m) => seenUpTo(w.items, m) === m).length} of {MILESTONES.length} milestones reached. Every pack of 100 below is one milestone.</div>
-      </div>
-      <div className="card">
-        <h3>Milestones: every 100 words</h3>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(92px, 1fr))', gap: 8 }}>
-          {Array.from({ length: PACKS }, (_, k) => k + 1).map((p) => {
-            const [from, to] = packRange(p);
-            const has = packs?.has(p);
-            const s = seenInPack(w.items, p);
-            return has ? (
-              <a key={p} className="soft small" href={href(`/words/pack/${p}`)} style={{ textDecoration: 'none', color: 'inherit', padding: 8 }}>
-                <b>
-                  {from}-{to}
-                </b>
-                <div className={s === PACK_SIZE ? '' : 'muted'} style={s === PACK_SIZE ? { color: 'var(--good)' } : undefined}>
-                  {s === PACK_SIZE ? '✓ done' : `${s}/100`}
-                </div>
-              </a>
-            ) : (
-              <div key={p} className="soft small faint" style={{ padding: 8, opacity: 0.55 }}>
-                <b>
-                  {from}-{to}
-                </b>
-                <div>not ready</div>
-              </div>
-            );
-          })}
-        </div>
-      </div>
+      </details>
+      {packs && packs.size < PACKS && <div className="small muted">Some word packs could not be loaded. Check your connection.</div>}
     </div>
   );
 }
@@ -183,7 +148,7 @@ export function WordsHome() {
 export function WordPack({ pack }: { pack: number }) {
   const [w, set] = useWords();
   const [cards, setCards] = useState<WordCard[] | null>(null);
-  const [open, setOpen] = useState<number | null>(null);
+  const [shown, setShown] = useState<number | null>(null);
   const [error, setError] = useState<string | null>(null);
   useEffect(() => {
     loadPack(pack)
@@ -192,6 +157,7 @@ export function WordPack({ pack }: { pack: number }) {
   }, [pack]);
   const [from, to] = packRange(pack);
   const left = cards ? cards.filter((c) => !w.items[c.rank]).length : 0;
+  const open = packOpen(w, pack);
   const status = (r: number) => {
     const s = w.items[r];
     if (!s) return null;
@@ -208,13 +174,21 @@ export function WordPack({ pack }: { pack: number }) {
       {error && <div className="banner error">{error}</div>}
       {cards && (
         <>
-          <button className="btn primary" onClick={() => go(`/words/learn?pack=${pack}`)} disabled={!left} style={{ alignSelf: 'flex-start' }}>
-            <Icon name="book" size={16} /> {left ? `Study this pack (${left} left)` : 'Pack finished'}
-          </button>
+          {!open && <div className="banner">Finish the earlier packs first, or pass this pack's test if you already know the words.</div>}
+          <div className="row">
+            {open && left > 0 && (
+              <button className="btn primary" onClick={() => go(`/words/learn?pack=${pack}`)}>
+                <Icon name="book" size={16} /> Study new words ({left} left)
+              </button>
+            )}
+            <button className={`btn ${open && left > 0 ? '' : 'primary'}`} onClick={() => go(`/words/test/${pack}`)}>
+              <Icon name="check" size={16} /> {packDone(w, pack) ? 'Take the test again' : 'Take the test'}
+            </button>
+          </div>
           <div className="card">
             {cards.map((c) => (
               <div key={c.rank} style={{ borderBottom: '1px solid var(--line)' }}>
-                <button className="list-item" style={{ marginTop: 0, width: '100%', border: 'none', background: 'none', textAlign: 'left' }} onClick={() => setOpen(open === c.rank ? null : c.rank)}>
+                <button className="list-item" style={{ marginTop: 0, width: '100%', border: 'none', background: 'none', textAlign: 'left' }} onClick={() => setShown(shown === c.rank ? null : c.rank)}>
                   <span className="small faint" style={{ width: 36 }}>
                     {c.rank}
                   </span>
@@ -224,12 +198,17 @@ export function WordPack({ pack }: { pack: number }) {
                   </span>
                   {status(c.rank) && <span className={`chip ${status(c.rank) === 'review' ? 'brand' : 'good'}`}>{status(c.rank)}</span>}
                 </button>
-                {open === c.rank && (
+                {shown === c.rank && (
                   <div style={{ padding: '4px 4px 12px' }}>
                     <CardBody card={c} />
                     {!w.items[c.rank] && (
                       <button className="btn small" onClick={() => set((x) => (x.items[c.rank] = [KNOWN, 0]))} style={{ marginTop: 8 }}>
                         I know this
+                      </button>
+                    )}
+                    {status(c.rank) && status(c.rank) !== 'review' && (
+                      <button className="btn small" onClick={() => set((x) => (x.items[c.rank] = [1, dayNumber()]))} style={{ marginTop: 8 }}>
+                        Study this again
                       </button>
                     )}
                   </div>
@@ -433,7 +412,7 @@ function WriteWord({ card: raw, onDone, onKnown }: { card: WordCard; onDone: (fi
   );
 }
 
-function CardBody({ card: raw }: { card: WordCard }) {
+export function CardBody({ card: raw }: { card: WordCard }) {
   const [w, set] = useWords();
   const card = applyFix(raw, w.fixes);
   const [fixing, setFixing] = useState(false);
@@ -664,262 +643,6 @@ function UseInSentence({ card }: { card: WordCard }) {
       )}
     </div>
   );
-}
-
-/** New words one at a time, then a quiz on the ones studied. */
-export function WordsLearn({ pack }: { pack?: number }) {
-  const app = useApp();
-  const [w, set] = useWords();
-  const packs = usePacks();
-  const elapsed = useElapsed();
-  const [card, setCard] = useState<WordCard | null>(null);
-  const [studied, setStudied] = useState<WordCard[]>([]);
-  const [phase, setPhase] = useState<'cards' | 'quiz' | 'done'>('cards');
-  const [error, setError] = useState<string | null>(null);
-  const [skipped, setSkipped] = useState(0);
-  const [written, setWritten] = useState(false);
-  const goal = useRef(Math.max(pack ? Math.min(w.daily, PACK_SIZE) : w.daily - learnedToday(w), pack ? 1 : Math.min(10, w.daily)));
-  const items = useRef(w.items);
-  items.current = w.items;
-
-  async function next(seen: Record<string, unknown> = items.current) {
-    if (!packs) return;
-    const [rank] = nextNew(seen as WordsData['items'], 1, packs, pack);
-    if (rank == null) {
-      setCard(null);
-      setPhase((p) => (p === 'cards' ? 'quiz' : p));
-      return;
-    }
-    try {
-      const [c] = await loadCards([rank]);
-      setCard(c);
-      setWritten(false);
-      setError(null);
-      window.scrollTo(0, 0);
-    } catch (e) {
-      setError(e instanceof Error ? e.message : String(e));
-    }
-  }
-  useEffect(() => {
-    next();
-  }, [packs]); // first card, once the list of packs is known
-
-  function known() {
-    if (!card) return;
-    const seen = { ...items.current, [card.rank]: [KNOWN, 0] };
-    set((x) => (x.items[card.rank] = [KNOWN, 0]));
-    setSkipped((n) => n + 1);
-    next(seen);
-  }
-
-  function gotIt() {
-    if (!card) return;
-    const today = dateKey();
-    const seen = { ...items.current, [card.rank]: [0, 0] };
-    set((x) => {
-      x.items[card.rank] = [0, 0];
-      x.today = { date: today, n: (x.today.date === today ? x.today.n : 0) + 1 };
-      noteLearned(x);
-    });
-    const list = [...studied, card];
-    setStudied(list);
-    if (list.length >= goal.current) setPhase('quiz');
-    else next(seen);
-  }
-
-  function finish(results: Map<number, boolean>) {
-    set((x) => {
-      for (const [rank, right] of results) {
-        x.items[rank] = gradeWord(x.items[rank], right);
-        if (!right) noteMiss(x, rank);
-      }
-    });
-    app.logAttempt({ at: Date.now(), kind: 'vocab', title: `Words: ${results.size} new`, seconds: elapsed(), scores: {}, detail: { words: results.size } });
-    setPhase('done');
-  }
-
-  if (phase === 'quiz' && studied.length) return <Quiz title="Check what you learned" cards={studied} onDone={finish} requeue />;
-  if (phase === 'quiz' || phase === 'done') {
-    return (
-      <div className="stack">
-        <h1>{studied.length ? 'Well done' : 'No new words left here'}</h1>
-        <div className="card stack">
-          {studied.length > 0 && (
-            <p style={{ margin: 0 }}>
-              {studied.length} word{studied.length === 1 ? '' : 's'} studied{skipped ? `, ${skipped} marked as known` : ''}. They come back for review tomorrow.
-            </p>
-          )}
-          <a className="btn primary" href={href('/words')} style={{ alignSelf: 'flex-start' }}>
-            Back to words
-          </a>
-        </div>
-      </div>
-    );
-  }
-  return (
-    <div className="stack">
-      <div className="spread small muted">
-        <span>
-          {card ? `Word ${card.rank.toLocaleString()} of ${TOTAL_WORDS.toLocaleString()}` : 'Loading…'}
-        </span>
-        <span>
-          {studied.length} / {goal.current} studied
-        </span>
-      </div>
-      <div className="bar">
-        <span style={{ width: `${(studied.length / goal.current) * 100}%` }} />
-      </div>
-      {error && <div className="banner error">{error}</div>}
-      {card && (
-        <div className="card fade-in" key={card.rank}>
-          {!written ? (
-            <WriteWord card={card} onDone={() => setWritten(true)} onKnown={known} />
-          ) : (
-            <CardBody card={card} />
-          )}
-          <div className="row" style={{ marginTop: 16 }}>
-            {written && (
-              <button className="btn primary" onClick={gotIt} autoFocus>
-                Next <Icon name="next" size={14} />
-              </button>
-            )}
-            {written && (
-              <button className="btn" onClick={known}>
-                <Icon name="check" size={14} /> I knew this
-              </button>
-            )}
-            {studied.length > 0 && (
-              <button className="btn ghost" onClick={() => setPhase('quiz')}>
-                Finish now
-              </button>
-            )}
-          </div>
-        </div>
-      )}
-    </div>
-  );
-}
-
-const QUIZ_LABEL = { meaning: 'What does this word mean?', arabic: 'Choose the Arabic meaning', cloze: 'Which word completes the text?' } as const;
-
-/** Multiple choice over the given words. With `requeue`, a missed word is asked once more at the end. */
-function Quiz({ title, cards: raw, onDone, requeue = false }: { title: string; cards: WordCard[]; onDone: (first: Map<number, boolean>) => void; requeue?: boolean }) {
-  const [w] = useWords();
-  const cards = useMemo(() => raw.map((c) => applyFix(c, w.fixes)), [raw]);
-  const [pool, setPool] = useState<WordCard[]>(cards);
-  useEffect(() => {
-    const packs = [...new Set(cards.map((c) => Math.ceil(c.rank / PACK_SIZE)))];
-    Promise.all(packs.map(loadPack)).then((p) => setPool(p.flat().map((c) => applyFix(c, w.fixes))));
-  }, [cards]);
-  const [queue, setQueue] = useState(() => cards.map((c) => ({ card: c, turn: 0 })));
-  const [picked, setPicked] = useState<number | null>(null);
-  const first = useRef(new Map<number, boolean>());
-  const cur = queue[0];
-  const q: QuizQuestion | null = useMemo(() => (cur ? makeQuestion(cur.card, pool, cur.turn) : null), [cur, pool]);
-  if (!cur || !q) return null;
-  const done = cards.length - new Set(queue.map((x) => x.card.rank)).size;
-  function choose(k: number) {
-    if (picked != null || !q) return;
-    setPicked(k);
-    if (!first.current.has(cur.card.rank)) first.current.set(cur.card.rank, k === q.answer);
-  }
-  function next() {
-    const right = picked === q!.answer;
-    const rest = queue.slice(1);
-    if (!right && requeue && cur.turn === 0) rest.push({ card: cur.card, turn: 1 });
-    if (!rest.length) return onDone(first.current);
-    setPicked(null);
-    setQueue(rest);
-  }
-  const shown = picked != null;
-  return (
-    <div className="stack">
-      <h1>{title}</h1>
-      <div className="small muted">
-        {done} of {cards.length} done
-      </div>
-      <div className="card stack" key={`${cur.card.rank}-${cur.turn}`}>
-        <div className="section-title">{QUIZ_LABEL[q.kind]}</div>
-        {q.kind === 'cloze' ? <p style={{ margin: 0, lineHeight: 1.8, fontSize: '1.08rem' }}>{q.prompt}</p> : <div style={{ fontSize: '1.9rem', fontWeight: 800 }}>{q.prompt}</div>}
-        {q.options.map((o, k) => {
-          const cls = shown ? (k === q.answer ? 'good' : k === picked ? 'bad' : '') : '';
-          return (
-            <button
-              key={k}
-              className={`list-item ${cls ? `chip ${cls}` : ''}`}
-              disabled={shown}
-              dir={q.kind === 'arabic' ? 'rtl' : undefined}
-              lang={q.kind === 'arabic' ? 'ar' : undefined}
-              onClick={() => choose(k)}
-              style={{ marginTop: 0, borderRadius: 10, justifyContent: 'flex-start', whiteSpace: 'normal', textAlign: q.kind === 'arabic' ? 'right' : 'left' }}
-            >
-              {o}
-            </button>
-          );
-        })}
-        {shown && (
-          <div className="soft small stack fade-in" style={{ gap: 4 }}>
-            <b>{cur.card.word}</b>
-            <div>{cur.card.english}</div>
-            <div dir="rtl" lang="ar" style={{ textAlign: 'right' }}>
-              {cur.card.arabic} — {cur.card.arabicDesc}
-            </div>
-          </div>
-        )}
-        {shown && (
-          <button className="btn primary" onClick={next} style={{ alignSelf: 'flex-start' }}>
-            Next <Icon name="next" size={14} />
-          </button>
-        )}
-      </div>
-    </div>
-  );
-}
-
-/** Words due today (up to 30 at a time). */
-export function WordsReview() {
-  const app = useApp();
-  const [w, set] = useWords();
-  const elapsed = useElapsed();
-  const [ranks] = useState(() => dueRanks(w.items).slice(0, 30));
-  const [cards, setCards] = useState<WordCard[] | null>(null);
-  const [score, setScore] = useState<{ right: number; total: number } | null>(null);
-  const [error, setError] = useState<string | null>(null);
-  useEffect(() => {
-    loadCards(ranks)
-      .then(setCards)
-      .catch((e) => setError(e instanceof Error ? e.message : String(e)));
-  }, [ranks]);
-  function finish(results: Map<number, boolean>) {
-    set((x) => {
-      for (const [rank, right] of results) {
-        x.items[rank] = gradeWord(x.items[rank], right);
-        if (!right) noteMiss(x, rank);
-      }
-    });
-    app.logAttempt({ at: Date.now(), kind: 'vocab', title: `Word review: ${results.size}`, seconds: elapsed(), scores: {}, detail: { words: results.size } });
-    setScore({ right: [...results.values()].filter(Boolean).length, total: results.size });
-  }
-  if (error) return <div className="banner error">{error}</div>;
-  if (score || !ranks.length) {
-    return (
-      <div className="stack">
-        <h1>{score ? 'Review done' : 'Nothing to review today'}</h1>
-        <div className="card stack">
-          {score && (
-            <p style={{ margin: 0 }}>
-              {score.right} of {score.total} right. Words you missed come back tomorrow; the others wait longer each time.
-            </p>
-          )}
-          <a className="btn primary" href={href('/words')} style={{ alignSelf: 'flex-start' }}>
-            Back to words
-          </a>
-        </div>
-      </div>
-    );
-  }
-  if (!cards) return <div className="muted">Loading…</div>;
-  return <WriteReview cards={cards} onDone={finish} />;
 }
 
 /** Reviews by writing each word; right on the first try counts as known for spacing. */
