@@ -1,0 +1,100 @@
+register|verb|You must [register] before the course begins. I [registered] online in two minutes.|to put your name on an official list|يسجّل|فعل يعني إضافة الاسم إلى قائمة رسمية|
+airport|noun|We got to the [airport] three hours early. The [airport] was so big that we took a train inside it.|a place where planes land and leave|مطار|مكان تهبط فيه الطائرات وتقلع منه|
+basic|adjective|I know only [basic] Spanish. The room was [basic]: a bed, a chair and a lamp.|simple; containing only what is needed most|أساسي / بسيط|صفة لما يقتصر على الأشياء الضرورية|
+effective|adjective|This medicine is very [effective]. The most [effective] way to learn words is to use them.|working well and giving the result you want|فعّال|صفة لما يعطي النتيجة المطلوبة|
+fully|adverb|The hotel is [fully] booked this week. I don't [fully] understand the rules of this game.|completely|بالكامل|تدل على التمام وعدم النقص|
+highly|adverb|She is a [highly] respected doctor. I [highly] recommend the fish soup.|very; to a high level|للغاية|تدل على درجة عالية من الصفة|
+mrs|noun|[Mrs]. Adams lives next door. Good evening, [Mrs]. Adams; we brought you some cake.|a title used before a married woman's family name|السيدة|لقب يسبق اسم عائلة المرأة المتزوجة|
+favor|noun|Can you do me a [favor]? I need a small [favor]: please water my plants this week.|something kind you do to help someone|معروف / خدمة|عمل لطيف تقدمه لمساعدة شخص|
+mistake|noun|I made a [mistake] in the first question. Everybody makes a [mistake] now and then.|something that is not right|خطأ|شيء غير صحيح يُفعل أو يُقال|
+weather|noun|The [weather] is lovely today. If the [weather] is bad tomorrow, we will play cards.|sun, rain, wind and how hot or cold it is|الطقس|حالة الجو من حرارة ومطر ورياح|
+profile|noun|She changed the photo on her [profile]. His [profile] says that he speaks six languages.|a short description of a person, often online|ملف شخصي|وصف قصير لشخص، وغالبًا على الإنترنت|
+concept|noun|Time is a difficult [concept] for small children. The [concept] of sharing is even harder for my son.|a general idea|مفهوم|فكرة عامة عن شيء|
+square|noun|Draw a [square] and color it red. Each side of the [square] is five centimeters long.|a shape with four equal sides|مربع|شكل له أربعة أضلاع متساوية|an open place in a town=We met in the main square.=ساحة
+citizen|noun|She became a [citizen] of Canada last year. Every [citizen] over eighteen can vote.|a person who legally belongs to a country|مواطن|شخص ينتمي قانونيًا إلى بلد|
+commit|verb|The man [committed] a crime when he was young. People who [commit] crimes go to prison.|to do something wrong or against the law|يرتكب|فعل يعني القيام بجريمة أو خطأ|to promise to do something=I can't commit to a date yet.=يلتزم
+evening|noun|We walk by the river every [evening]. Yesterday [evening], we saw a family of ducks there.|the part of the day between afternoon and night|مساء|الوقت بين العصر والليل|
+equipment|noun|The gym has new [equipment]. We carried our camping [equipment] up the hill.|the things you need for an activity; it has no plural|معدات|الأدوات اللازمة لنشاط معين|
+freedom|noun|They fought for the [freedom] of their country. A bike gives a child a feeling of [freedom].|being able to do what you want|حرية|القدرة على فعل ما تريد دون قيد|
+sick|adjective|I feel [sick]; I think it was the fish. My son is [sick] too, and he ate only the rice.|not well; ill|مريض|صفة لمن ليس بصحة جيدة|
+advice|noun|Can you give me some [advice]? My father's [advice] was simple: sleep before you decide.|what you tell someone to help them decide; it has no plural|نصيحة|رأي تقدمه لمساعدة شخص على القرار|
+fashion|noun|She studies [fashion] in Milan. Long coats are in [fashion] again this winter.|the style of clothes that is popular now|موضة|طراز الملابس الرائج في وقت معين|
+coast|noun|We drove along the [coast] with the windows open. There are many small towns on the [coast].|the land next to the sea|ساحل|الأرض المجاورة للبحر|
+rose|noun|He gave her a red [rose]. The [rose] came from their neighbor's garden, and the neighbor knew it.|a flower with a sweet smell and sharp points on its stem|وردة|زهرة طيبة الرائحة لها شوك|
+conversation|noun|I had a long [conversation] with a stranger on the train. Our [conversation] began with the weather and ended with love.|a talk between two or more people|محادثة|كلام متبادل بين شخصين أو أكثر|
+tool|noun|A hammer is a useful [tool]. Use the right [tool], and the job takes half the time.|something you hold and use to do a job|أداة|شيء تستخدمه بيدك لأداء عمل|
+royal|adjective|The [royal] family waved from the window. We visited the [royal] palace on our second day.|relating to a king or queen|ملكي|صفة لما يخص الملك أو الملكة|
+stress|noun|She is under a lot of [stress] at work. Walking in the forest helps her forget the [stress].|the worried feeling when you have too much to do|توتر / ضغط نفسي|شعور بالقلق بسبب كثرة المسؤوليات|to say that something is important (verb)=He stressed the need for rest.=يشدد على
+broken|adjective|The kitchen window is [broken]. We found a [broken] cup next to it, and a very quiet child.|damaged; not working|مكسور / معطّل|صفة لما تلف أو توقف عن العمل|
+christian|adjective|Easter is a [Christian] holiday. There is a small [Christian] school near the old church.|relating to the religion of Jesus Christ|مسيحي|صفة لما يخص الديانة المسيحية|
+eventually|adverb|It took years, but she [eventually] became a pilot. The bus came [eventually], with no lights and a singing driver.|in the end, after a long time|في النهاية|تدل على حدوث الأمر بعد وقت طويل، ولا تعني ربما|
+holy|adjective|Mecca is a [holy] city for Muslims. People take off their shoes before entering this [holy] place.|special because it belongs to God or religion|مقدّس|صفة لما له مكانة دينية عالية|
+otherwise|adverb|Take a map; [otherwise], you will get lost. The room is small, but [otherwise] it is perfect.|if not; apart from that|وإلا / فيما عدا ذلك|تدل على ما يحدث إن لم يتحقق الأمر|
+responsible|adjective|Who is [responsible] for the children today? She is a very [responsible] girl, so her parents trust her.|having the duty to take care of something|مسؤول|صفة لمن عليه واجب العناية بأمر|
+payment|noun|The first [payment] is due in March. We take [payment] by card or in cash.|money that you give for something|دفعة / دفع|المال الذي يُعطى مقابل شيء|
+fat|adjective|Our cat is too [fat] to jump onto the chair. The vet says a [fat] cat needs more play and less fish.|having too much weight|سمين|صفة لمن زاد وزنه كثيرًا، وقد تكون جارحة|an oily part of food (noun)=Cut the fat off the meat.=دهن
+complex|adjective|The human brain is very [complex]. He explained a [complex] idea with two apples and a spoon.|having many parts and hard to understand|معقّد|صفة لما كثرت أجزاؤه وصعب فهمه|
+promote|verb|She was [promoted] to manager last month. The company rarely [promotes] people so quickly.|to give someone a higher job|يرقّي|فعل يعني رفع الموظف إلى منصب أعلى|to help something grow or sell=They promoted the film on TV.=يروّج لـ
+pair|noun|I need a new [pair] of shoes. My old [pair] let the rain in.|two things that are used together|زوج|شيئان يُستخدمان معًا مثل الحذاء|
+champion|noun|She is the world [champion] in swimming. The [champion] trains at five every morning.|the winner of a big competition|بطل|الفائز بمنافسة كبيرة|
+tear|noun|A [tear] ran down his face. He wiped the [tear] away and said it was the onions.|a drop of water from your eye|دمعة|قطرة ماء تنزل من العين|to pull apart, as with paper or cloth (verb)=Don't tear the letter.=يمزّق
+enemy|noun|The two men were [enemies] for years. One day, his old [enemy] helped him fix his roof.|a person who hates you or wants to hurt you|عدو|من يكرهك أو يريد إيذاءك|
+taste|noun|I don't like the [taste] of this medicine. The honey hides the [taste] a little.|what you notice in your mouth when you eat or drink|طعم|ما يشعر به اللسان عند الأكل|to try food or drink (verb)=Taste this soup.=يتذوق
+protection|noun|A hat gives [protection] from the sun. The old wall was built for the [protection] of the city.|keeping someone or something safe|حماية|إبعاد الأذى عن الشيء|
+license|noun|You need a [license] to drive. He failed the test twice before he got his [license].|an official paper that lets you do something|رخصة|وثيقة رسمية تسمح لك بفعل شيء|
+metal|noun|The gate is made of [metal]. In the sun, the [metal] gets too hot to touch.|a hard, shiny material such as iron or gold|معدن|مادة صلبة لامعة مثل الحديد والذهب|
+google|verb|If you don't know the answer, [google] it. I [googled] my own name and found a famous dentist.|to look for something on the internet|يبحث في غوغل|فعل غير رسمي يعني البحث على الإنترنت|
+status|noun|What is the [status] of my order? The screen says its [status] is "on the way".|the situation of something at a certain time|حالة / وضع|الوضع الحالي للشيء|a person's position among others=Doctors have high status here.=مكانة
+combine|verb|[Combine] the eggs and milk in a bowl. This trip [combined] work with a little rest.|to put two or more things together|يجمع بين / يدمج|فعل يعني ضم شيئين أو أكثر معًا|
+mouth|noun|Open your [mouth] and say "ah". Don't talk with food in your [mouth].|the part of the face you eat and speak with|فم|الجزء الذي نأكل ونتكلم به|
+profit|noun|The shop made a small [profit] this year. They used the [profit] to paint the walls.|money you gain when you sell for more than you spent|ربح|ما يزيد من المال بعد خصم التكاليف|
+correct|adjective|Your answer is [correct]. Please check that your phone number is [correct] on this form.|right; with no mistakes|صحيح|صفة لما لا خطأ فيه|to make a mistake right (verb)=Please correct my English.=يصحح
+strategy|noun|We need a new [strategy] to win. Their [strategy] is to run a lot and wait for us to get tired.|a plan for reaching a goal|استراتيجية|خطة للوصول إلى هدف|
+budget|noun|Our [budget] for the trip is five hundred dollars. The hotel took half of the [budget].|the amount of money you plan to spend|ميزانية|المبلغ المخصص للإنفاق|
+flow|verb|The river [flows] into the sea. After the rain, water [flowed] down our street.|to move smoothly, like water|يتدفق|فعل يعني الجريان بسهولة مثل الماء|
+display|noun|There is a [display] of old cars in the square. Children were not allowed to touch the [display].|things put in a place for people to look at|عرض|أشياء موضوعة ليراها الناس|to show (verb)=The shop displays new shoes.=يعرض
+stream|noun|A small [stream] runs behind the house. My children build tiny boats and race them in the [stream].|a very small river|جدول ماء|نهر صغير جدًا|to watch or listen on the internet as it plays (verb)=We streamed the match.=يبث / يشاهد عبر الإنترنت
+wave|noun|A big [wave] knocked me over. The next [wave] took my hat.|a line of water that rises and moves on the sea|موجة|ماء يرتفع ويتحرك على سطح البحر|to move your hand to say hello or goodbye (verb)=She waved to us.=يلوّح
+aim|noun|My [aim] is to speak English without fear. With that [aim], I talk to someone new every week.|what you hope to do|هدف|ما ترجو تحقيقه|to point something at a target (verb)=He aimed at the tree.=يصوّب
+nine|number|School starts at [nine]. My daughter is [nine], and she is never on time.|the number 9|تسعة|العدد 9|
+politics|noun|My uncles talk about [politics] all night. I leave the room when [politics] begins and come back for dessert.|the activities of government and of people who want power|السياسة|شؤون الحكم وما يتعلق بها|
+saturday|noun|The market is open every [Saturday]. On [Saturday] mornings, the whole street smells of bread.|the day after Friday|السبت|اليوم الذي يأتي بعد الجمعة|
+therefore|adverb|He was ill and [therefore] stayed at home. The bridge is closed; [therefore], all buses are late.|for that reason|لذلك|تدل على النتيجة المترتبة على السبب|
+truly|adverb|I am [truly] sorry for what I said. It was a [truly] beautiful wedding.|really; sincerely|حقًا / بصدق|تؤكد صدق الكلام أو قوة الصفة|
+flower|noun|This [flower] opens only at night. She put one [flower] in a glass on the table.|the colored part of a plant|زهرة|الجزء الملوّن من النبات|
+indicate|verb|The red light [indicates] that the door is locked. The study [indicated] that children sleep too little.|to show or be a sign of something|يشير إلى / يدل على|فعل يعني إظهار أمر أو الدلالة عليه|
+foundation|noun|The [foundation] of the house is strong. Without a good [foundation], the walls would crack.|the part under a building that holds it up|أساس|الجزء الذي يقوم عليه المبنى|an organization that gives money to help people=The foundation built a school.=مؤسسة خيرية
+bridge|noun|We crossed the [bridge] on foot. From the middle of the [bridge], you can see both sides of the city.|something built over a river or road so people can cross|جسر|بناء فوق نهر أو طريق يعبر عليه الناس|
+lock|verb|[Lock] the door when you leave. I [locked] it this morning with the keys still inside.|to close with a key|يقفل|فعل يعني إغلاق الشيء بالمفتاح|the thing a key opens (noun)=The lock is broken.=قفل
+estate|noun|The family owns a large [estate] in the country. There are two lakes on the [estate].|a large area of private land, often with a big house|ملكية واسعة|أرض خاصة كبيرة فيها منزل غالبًا|everything a person leaves when they die=His estate went to his wife.=تركة
+dry|adjective|My hair is still not [dry]. Put the bread in a [dry] place.|with no water in or on it|جاف|صفة لما لا ماء فيه|to make or become dry (verb)=Dry your hands.=يجفف
+appreciate|verb|I really [appreciate] your help. My mother [appreciated] the flowers more than the expensive gift.|to be thankful for something|يقدّر / يمتنّ لـ|فعل يعني الشعور بالامتنان وقيمة الشيء|
+cheap|adjective|This phone was [cheap], but it works well. We ate at a [cheap] café near the station.|costing little money|رخيص|صفة لما قلّ سعره|
+dude|noun|Hey, [dude], is this your ball? That [dude] over there says it's his.|a man, or a friendly word to call him (informal)|يا صاحبي / شخص|كلمة عامية ينادى بها الصديق أو تشير إلى رجل|
+coffee|noun|I can't start the day without [coffee]. This [coffee] is from Yemen, and it smells wonderful.|a hot brown drink that helps you stay awake|قهوة|مشروب بني ساخن يساعد على اليقظة|
+bottom|noun|My keys were at the [bottom] of the bag. Sign your name at the [bottom] of the page.|the lowest part of something|أسفل / قاع|أخفض جزء من الشيء|
+wedding|noun|Three hundred people came to their [wedding]. At the [wedding], my grandfather danced more than the groom.|the event when two people get married|حفل زفاف|مناسبة يتزوج فيها شخصان|
+volume|noun|Please turn down the [volume]; the baby is asleep. At this [volume], I can't hear you at all.|how loud a sound is|مستوى الصوت|درجة ارتفاع الصوت أو انخفاضه|the space something fills=Measure the volume of the box.=حجم
+smile|verb|She always [smiles] at the bus driver. Today he [smiled] back for the first time.|to turn up your mouth because you are happy|يبتسم|فعل يعني إظهار السرور على الوجه|
+define|verb|Can you [define] the word "home"? My son [defined] it as the place where the cat is.|to say exactly what something means|يعرّف|فعل يعني تحديد معنى الشيء بدقة|
+advantage|noun|One [advantage] of this flat is the big kitchen. Being tall is an [advantage] in some sports.|something that helps you or makes a thing better|ميزة / أفضلية|شيء يجعل الأمر أفضل أو يساعدك على النجاح|
+object|noun|There was a strange [object] on the beach. The [object] was round, heavy and covered with shells.|a thing you can see and touch|شيء / جسم|غرض يمكن رؤيته ولمسه|to say you don't agree (verb)=Nobody objected to the plan.=يعترض
+victim|noun|The [victim] was taken to the hospital. The police asked the [victim] to describe the car.|a person who is hurt or killed by someone or something|ضحية|شخص تعرض للأذى بسبب جريمة أو حادث|
+ban|verb|They [banned] cars from the old city. Some schools want to [ban] phones as well.|to say officially that something is not allowed|يحظر|فعل يعني منع الشيء رسميًا|
+investigation|noun|The police started an [investigation] into the fire. The [investigation] showed that a candle was the cause.|when people try to find out the truth about something|تحقيق|البحث لمعرفة حقيقة أمر ما|
+reserve|verb|I'd like to [reserve] a table for four. We [reserved] the one next to the window.|to ask for a seat, table or room to be kept for you|يحجز|فعل يعني طلب إبقاء المكان لك|something kept to use later (noun)=We have a reserve of water.=احتياطي
+edge|noun|Don't put the glass on the [edge] of the table. The cat walks along the [edge] and waits for it to fall.|the part where something ends|حافة|الطرف الذي ينتهي عنده الشيء|
+duty|noun|It is my [duty] to tell the truth. The guard was on [duty] all night.|something you must do because it is right or your job|واجب|ما يجب عليك فعله بحكم العمل أو الأخلاق|
+border|noun|The river is the [border] between the two countries. We showed our passports at the [border].|the line between two countries|حدود|الخط الفاصل بين بلدين|
+command|noun|The dog sits down on [command]. The officer gave a [command], and everyone stopped.|an order that you must follow|أمر|كلام يجب تنفيذه|
+switch|noun|The light [switch] is behind the door. In the dark, I pressed the wrong [switch], and music began to play.|a small thing you press to turn something on or off|مفتاح كهربائي|زر لتشغيل الأجهزة أو إطفائها|to change from one thing to another (verb)=I switched to tea.=ينتقل / يبدّل
+mobile|adjective|We bought coffee from a [mobile] shop on the beach. A [mobile] clinic visits our village every month.|able to move or be moved easily|متنقل|صفة لما يمكن نقله بسهولة|
+engage|verb|A good teacher knows how to [engage] children. Her story [engaged] them so much that nobody heard the bell.|to get and keep someone's interest|يجذب الاهتمام|فعل يعني شد انتباه الشخص وإشراكه|be engaged: to have promised to marry=They are engaged.=مخطوب
+institute|noun|He teaches at a language [institute]. The [institute] offers free lessons on Mondays.|a place for study or research|معهد|مكان للدراسة أو البحث|
+sad|adjective|She was [sad] when her friend moved away. It is a [sad] song, but I love it.|not happy|حزين|صفة لمن أو لما فيه حزن|
+quote|verb|My father likes to [quote] old poets. Last night he [quoted] one, and my mother finished the line.|to repeat the exact words of someone|يقتبس|فعل يعني نقل كلام شخص بنصه|the price someone says a job will cost (noun)=I got a quote for the roof.=عرض سعر
+lawyer|noun|You should talk to a [lawyer] before you sign. My [lawyer] found a mistake on page nine.|a person who helps people with the law|محامٍ|من يساعد الناس في الأمور القانونية|
+boat|noun|We rented a small [boat] for the day. Water came into the [boat], so we became good swimmers.|a small vehicle for traveling on water|قارب|مركبة صغيرة تسير على الماء|
+reaction|noun|What was her [reaction] to the news? His first [reaction] was to laugh.|what you say, do or feel because of something|ردة فعل|ما يصدر عن الشخص بسبب أمر ما|
+decade|noun|They have lived here for a [decade]. In the last [decade], the city has changed completely.|a period of ten years|عقد (عشر سنوات)|مدة تتكون من عشر سنوات|
+finance|noun|She studied [finance] and now works in a bank. My husband takes care of the family's [finances].|the managing of money|تمويل / شؤون مالية|إدارة المال وكل ما يتعلق به|

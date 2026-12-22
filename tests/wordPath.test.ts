@@ -33,10 +33,10 @@ const fill = (w: WordsData, from: number, to: number, box: number, due = 0) => {
   return w;
 };
 
-describe('hand-written cards for words 1-1,200', () => {
-  const cards = Array.from({ length: 12 }, (_, k) => pack(k + 1)).flat();
+describe('hand-written cards for words 1-1,500', () => {
+  const cards = Array.from({ length: 15 }, (_, k) => pack(k + 1)).flat();
   it('follow the list and are complete', () => {
-    expect(cards.map((c) => c.word)).toEqual((list as string[]).slice(0, 1200));
+    expect(cards.map((c) => c.word)).toEqual((list as string[]).slice(0, 1500));
     for (const c of cards) {
       expect(c.source, c.word).toBeUndefined();
       expect(c.arabic, c.word).toMatch(/[\u0600-\u06FF]/);
