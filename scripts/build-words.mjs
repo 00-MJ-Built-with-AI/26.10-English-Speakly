@@ -6,7 +6,8 @@
  *
  * One card per line:  word|pos|paragraph|english|arabic|Arabic description|other meanings
  * In the paragraph every use of the word is in [brackets]. Other meanings are "meaning=example=Arabic",
- * separated by ";". The Academic tag, word family and common partners stay as they are in the pack.
+ * separated by ";". The Academic tag and word family stay as they are in the pack.
+ * The "Often used with" phrases come from partners.txt:  word|phrase, phrase
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -66,6 +67,26 @@ for (const file of fs.readdirSync(src).filter((f) => /^pack-\d\d\.txt$/.test(f))
   fs.writeFileSync(target, JSON.stringify(merged));
   console.log(`wrote pack ${n}`);
 }
+// "Often used with": partners.txt -> the partners of every card it lists.
+const partners = new Map();
+for (const line of fs.readFileSync(path.join(src, 'partners.txt'), 'utf8').split(/\r?\n/)) {
+  if (!line.trim() || line.startsWith('#')) continue;
+  const [word, phrases, extra] = line.split('|');
+  const at = `partners ${word}`;
+  if (phrases === undefined || extra !== undefined) bad(`${at}: needs exactly one "|"`);
+  if (!list.includes(word)) bad(`${at}: not in the word list`);
+  if (partners.has(word)) bad(`${at}: listed twice`);
+  partners.set(word, (phrases ?? '').split(',').map((p) => p.trim()).filter(Boolean));
+}
+if (!problems && !process.argv.includes('--check')) {
+  for (const file of fs.readdirSync(out).filter((f) => /^pack-\d\d\.json$/.test(f))) {
+    const cards = JSON.parse(fs.readFileSync(path.join(out, file), 'utf8'));
+    if (!cards.some((c) => partners.has(c.word))) continue;
+    fs.writeFileSync(path.join(out, file), JSON.stringify(cards.map((c) => (partners.has(c.word) ? { ...c, partners: partners.get(c.word) } : c))));
+  }
+}
+/** Usage practice covers the words with hand-written cards. */
+const USAGE_WORDS = 1800;
 // Word-usage practice: usage.txt -> usage.json, one item per line (the format is at the top of usage.txt).
 const usageFile = path.join(src, 'usage.txt');
 if (fs.existsSync(usageFile)) {
@@ -81,7 +102,7 @@ if (fs.existsSync(usageFile)) {
     const gap = (text ?? '').match(/\[([^\]]*)\]/g) ?? [];
     if (f.length !== 6) bad(`${at}: ${f.length} fields instead of 6`);
     if (!['fix', 'choose'].includes(kind)) bad(`${at}: unknown kind`);
-    if (rank < 1 || rank > 1000) bad(`${at}: not in the first 1,000 words`);
+    if (rank < 1 || rank > USAGE_WORDS) bad(`${at}: not in the first ${USAGE_WORDS} words`);
     if (gap.length !== 1 || (kind === 'fix') !== (gap[0] !== '[]')) bad(`${at}: the marked part is wrong`);
     if (!why || !ARABIC.test(arabic ?? '')) bad(`${at}: the reason is missing`);
     const list2 = (answers ?? '').split('/');

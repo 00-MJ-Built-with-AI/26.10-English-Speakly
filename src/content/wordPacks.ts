@@ -7,7 +7,7 @@ let manifest: Promise<Set<number>> | undefined;
 let list: Promise<string[]> | undefined;
 let usage: Promise<UsageItem[]> | undefined;
 
-/** Word-usage exercises for the first 1,000 words. */
+/** Word-usage exercises for the first 1,800 words. */
 export function loadUsage(): Promise<UsageItem[]> {
   usage ??= fetch('/words/usage.json')
     .then((r) => (r.ok ? (r.json() as Promise<UsageItem[]>) : []))

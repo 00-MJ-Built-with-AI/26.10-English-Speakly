@@ -244,3 +244,228 @@ choose|treatment|This is a new treatment [] back pain.|for/from/to|Treatment for
 choose|surprise|To my [], the shop was open.|surprise/surprised/surprising|"To my surprise" uses the noun.|بعد to my يأتي الاسم.
 choose|interview|I [] a job interview tomorrow.|have/make/do|We have an interview.|نقول have an interview.
 choose|addition|In addition [] English, she speaks French.|to/of/for|In addition to something.|نقول in addition to.
+fix|discuss|We [discussed about] the plan.|discussed|"Discuss" needs no "about".|الفعل discuss لا يأتي بعده about.
+fix|despite|[Despite of] the rain, we went out.|Despite/In spite of|Say "despite" or "in spite of".|نقول despite دون of، أو in spite of.
+fix|avoid|I avoid [to drive] at night.|driving|Avoid + -ing.|بعد avoid يأتي الفعل مع ing.
+fix|imagine|I can't imagine [to live] without music.|living|Imagine + -ing.|بعد imagine يأتي الفعل مع ing.
+fix|thousand|The library has ten [thousands books].|thousand books|After a number, "thousand" has no "s".|بعد العدد لا نضيف s إلى thousand.
+fix|interesting|I am [interesting] in old cars.|interested|You are interested; the thing is interesting.|الشخص interested والشيء interesting.
+fix|worry|Don't [be worry]; everything will be fine.|worry/be worried|Say "don't worry" or "don't be worried".|نقول don't worry أو don't be worried.
+fix|tomorrow|I will see you [in tomorrow].|tomorrow|"Tomorrow" takes no preposition.|كلمة tomorrow لا يسبقها حرف جر.
+fix|nature|We love walking in [the nature].|nature|"Nature" takes no "the" here.|لا نضع the قبل nature بهذا المعنى.
+fix|crime|He [did a crime] and went to prison.|committed a crime|We commit a crime.|نقول commit a crime.
+fix|introduce|Let me [introduce you my wife].|introduce you to my wife/introduce my wife to you/introduce my wife|Introduce someone to someone.|نقول introduce ثم الشخص ثم to.
+fix|recently|I [have recently buy] a new phone.|have recently bought/recently bought|After "have", use the third form: bought.|بعد have يأتي التصريف الثالث bought.
+fix|suffer|She [suffers of] back pain.|suffers from|Suffer from something.|نقول suffer from.
+fix|favorite|Blue is my [most favorite] color.|favorite/favourite|"Favorite" already means the one you like most.|كلمة favorite تعني الأفضل فلا نضيف most.
+fix|dollar|This shirt costs ten [dollar].|dollars|More than one takes "s".|مع الجمع نقول dollars.
+fix|occur|The accident [was occurred] at night.|occurred/happened|"Occur" is never used with "was" like this.|نقول occurred دون was.
+choose|trip|We are going [] a trip to the desert.|on/to/in|Go on a trip.|نقول go on a trip.
+choose|solution|What is the solution [] this problem?|to/from/at|A solution to a problem.|نقول solution to وليس from.
+choose|impact|The new road had a big impact [] our village.|on/to/at|An impact on something.|نقول impact on.
+choose|weekend|What are you doing [] the weekend?|at/in/to|At the weekend (UK) or on the weekend (US).|نقول at أو on مع weekend وليس in.
+choose|direction|You are going [] the wrong direction.|in/to/at|In a direction.|نقول in the direction وليس to.
+choose|radio|I heard the news [] the radio.|on/in/at|On the radio.|نقول on the radio.
+choose|floor|We live [] the third floor.|on/in/at|On a floor.|مع الطوابق نستخدم on.
+choose|secret|Can you [] a secret?|keep/hold/save|We keep a secret.|نقول keep a secret.
+choose|memory|She has a good memory [] names.|for/on/to|A memory for names or faces.|نقول memory for.
+choose|except|Everyone came [] Omar.|except/unless/expect|"Except" leaves someone out; "expect" means to wait for.|كلمة except للاستثناء، أما expect فتعني يتوقع.
+choose|heavy|There was [] traffic this morning.|heavy/strong/thick|Heavy traffic, heavy rain.|نقول heavy traffic و heavy rain.
+fix|depend|It [depends of] the weather.|depends on|Depend on something.|نقول depend on وليس of.
+fix|unless|You can't come in [unless you don't have] a ticket.|unless you have/if you don't have|"Unless" already means "if not".|كلمة unless فيها معنى النفي فلا نضيف not.
+fix|attend|She [attended to] the meeting.|attended/went to|Attend a meeting, with no "to".|نقول attend a meeting دون to.
+fix|interested|Are you [interested to] art?|interested in|Interested in something.|نقول interested in.
+fix|hundred|Three [hundreds people] came to the wedding.|hundred people|After a number, "hundred" has no "s".|بعد العدد لا نضيف s إلى hundred.
+fix|nobody|Nobody [didn't come] to the party.|came|"Nobody" is already negative.|كلمة nobody تفيد النفي فلا نضيف not.
+fix|anymore|She moved to Jeddah. She [lives here anymore].|doesn't live here anymore/does not live here anymore/no longer lives here|Use "anymore" with "not".|تأتي anymore مع النفي.
+fix|steal|A thief [stole me] on the bus.|robbed me/stole from me|A thief steals a thing but robs a person.|نقول steal للشيء و rob للشخص.
+fix|cook|My brother is a good [cooker].|cook|A cook is a person; a cooker is a machine.|كلمة cook للشخص و cooker للجهاز.
+fix|prevent|The snow prevented us [to leave].|from leaving/leaving|Prevent someone from + -ing.|نقول prevent ثم الشخص ثم from والفعل مع ing.
+fix|knowledge|She has [many knowledges] about birds.|a lot of knowledge/much knowledge/good knowledge/lots of knowledge|"Knowledge" has no plural.|كلمة knowledge لا تُجمع.
+fix|wake|A noise [waked me up] at four.|woke me up/woke me|The past of "wake" is "woke".|ماضي wake هو woke.
+fix|german|My cousin speaks [the German].|German|Languages take no "the".|اللغات لا تأخذ the.
+fix|camp|We want to [go to camping] in spring.|go camping|Go + -ing: go camping.|نقول go camping دون to.
+fix|professor|My uncle is [professor] at the university.|a professor|Jobs need "a" or "an".|قبل المهنة نضع a.
+fix|replace|We [replaced the old sofa by] a new one.|replaced the old sofa with|Replace a thing with another thing.|نقول replace ثم الشيء ثم with.
+choose|smoke|My father gave up [] last year.|smoking/smoke/to smoke|Give up + -ing.|بعد give up يأتي الفعل مع ing.
+choose|doubt|I have no doubt [] it.|about/from/with|Doubt about something.|نقول doubt about.
+choose|influence|My aunt had a great influence [] me.|on/to/for|An influence on someone.|نقول influence on.
+choose|flight|We nearly missed our [].|flight/fly/flying|"Flight" is the noun; "fly" is the verb.|كلمة flight اسم و fly فعل.
+choose|tie|Can you [] your shoes?|tie/close/lock|We tie our shoes.|نقول tie your shoes.
+choose|marriage|After forty years of [], they still hold hands.|marriage/married/marry|After "of", use the noun.|بعد of يأتي الاسم marriage.
+choose|exchange|I'd like to exchange this shirt [] a bigger one.|for/by/to|Exchange one thing for another.|نقول exchange ثم الشيء ثم for.
+choose|competition|She [] a singing competition last year.|won/beat/gained|We win a competition; we beat a person.|نقول win للمسابقة و beat للشخص.
+choose|successful|He is a [] lawyer.|successful/success/succeed|"Successful" is the adjective.|كلمة successful صفة و success اسم.
+choose|gift|He has a gift [] languages.|for/of/to|A gift for something.|نقول gift for.
+choose|limit|There is a limit [] what I can do.|to/from/at|A limit to something.|نقول limit to.
+choose|waste|That film was a waste [] time.|of/for/from|A waste of time.|نقول a waste of time.
+choose|arrest|The police arrested him [] stealing a car.|for/of/about|Arrest someone for something.|نقول arrest ثم الشخص ثم for.
+choose|agreement|We finally [] an agreement.|reached/arrived/did|We reach an agreement.|نقول reach an agreement.
+fix|recommend|I [recommend you this book].|recommend this book/recommend this book to you|Recommend a thing (to someone).|نقول recommend ثم الشيء ثم to والشخص.
+fix|yesterday|I [have seen him] yesterday.|saw him|With "yesterday", use the simple past.|مع yesterday نستخدم الماضي البسيط.
+fix|refuse|He refused [helping] me.|to help|Refuse + to + verb.|بعد refuse نقول to ثم الفعل.
+fix|admit|He admitted [to steal] the money.|stealing/to stealing/that he stole|Admit + -ing.|بعد admit يأتي الفعل مع ing.
+fix|easily|She learns languages [easy].|easily/very easily|Use the -ly form to describe how someone does something.|لوصف الفعل نستخدم easily.
+fix|glad|I'm glad [for see] you.|to see|Glad + to + verb.|بعد glad نقول to ثم الفعل.
+fix|argue|He [argued to] his boss about money.|argued with|Argue with a person about a thing.|نقول argue with للشخص و about للموضوع.
+fix|traffic|There [are many traffics] this morning.|is a lot of traffic/is lots of traffic/is heavy traffic/is much traffic|"Traffic" has no plural.|كلمة traffic لا تُجمع.
+fix|luck|You got the job! [You have lucky]!|You are lucky/You're lucky|Be lucky; have good luck.|نقول be lucky أو have good luck.
+fix|trouble|He is [in a trouble] at school.|in trouble|In trouble, with no "a".|نقول in trouble دون a.
+fix|library|I bought this book from the [library].|bookshop/bookstore/book shop/book store|A library lends books; a bookshop sells them.|المكتبة العامة library، ومحل بيع الكتب bookshop.
+fix|bus|We went there [by the bus].|by bus/on the bus|By bus, with no "the".|نقول by bus دون the.
+fix|necessary|[Is necessary] to book a table.|It is necessary/It's necessary|An English sentence needs a subject: it.|الجملة الإنجليزية تحتاج إلى فاعل مثل it.
+fix|none|None of my friends [don't smoke].|smoke/smokes|"None" is already negative.|كلمة none تفيد النفي فلا نضيف not.
+fix|deserve|You deserve [taking a rest].|a rest/to rest/to take a rest|Deserve + a thing, or to + verb.|بعد deserve يأتي اسم أو to ثم الفعل.
+fix|loan|The bank gave me a [lend].|loan|"Loan" is the noun; "lend" is the verb.|كلمة loan اسم و lend فعل.
+fix|behavior|His [behaviors are] very bad today.|behavior is/behaviour is|"Behavior" is usually singular.|كلمة behavior تُستخدم مفردة عادةً.
+choose|suit|Red really [] you.|suits/fits/agrees|A color suits you; a size fits you.|نقول suit للون و fit للمقاس.
+choose|joke|He likes to [] jokes.|tell/say/speak|We tell a joke.|نقول tell a joke.
+choose|speech|She [] a speech at the wedding.|gave/said/told|We give or make a speech.|نقول give a speech.
+choose|balance|I lost my [] and fell off the bike.|balance/scale/level|We lose our balance.|نقول lose my balance.
+choose|ticket|I'd like a ticket [] Riyadh, please.|to/of/on|A ticket to a place.|نقول ticket to مع المكان.
+choose|earn|She [] a good salary.|earns/wins/beats|We earn money by working; we win a prize.|نقول earn لمال العمل و win للجائزة.
+choose|connection|There is a connection [] food and health.|between/from/of|A connection between two things.|نقول connection between.
+choose|achieve|After years of work, she [] her goal.|achieved/arrived/succeeded|We achieve a goal; we succeed in something.|نقول achieve a goal.
+choose|injury|He can't play because of a knee [].|injury/injured/injure|"Injury" is the noun.|كلمة injury اسم و injure فعل.
+choose|economy|The country's [] is growing.|economy/economic/economical|"Economy" is the noun.|كلمة economy اسم و economic صفة.
+fix|advice|My father gave me [a good advice].|good advice/some good advice/a good piece of advice/a piece of good advice|"Advice" has no "a" and no plural.|كلمة advice لا تُجمع ولا تأخذ a.
+fix|equipment|The gym has a lot of new [equipments].|equipment|"Equipment" has no plural.|كلمة equipment لا تُجمع.
+fix|weather|[What a nice weather]!|What nice weather/What lovely weather|"Weather" takes no "a".|كلمة weather لا تأخذ a.
+fix|mistake|I took your bag [by a mistake].|by mistake|By mistake, with no "a".|نقول by mistake دون a.
+fix|responsible|Who is [responsible of] the children?|responsible for|Responsible for something.|نقول responsible for.
+fix|politics|He is interested in [politic].|politics|The word always ends in "s".|كلمة politics تنتهي دائمًا بحرف s.
+fix|evening|We walk by the river [at the evening].|in the evening/every evening|In the morning, in the evening, but at night.|نقول in the evening لكن at night.
+fix|pair|I need [a new shoes].|new shoes/a new pair of shoes/some new shoes|Shoes are plural: new shoes or a pair of shoes.|كلمة shoes جمع فلا تأخذ a.
+fix|appreciate|I [am appreciating] your help.|appreciate/really appreciate|"Appreciate" is not used in the -ing form here.|الفعل appreciate لا يأتي هنا مع ing.
+fix|wedding|Three hundred people came to their [marriage party].|wedding/wedding party|The party is a wedding; marriage is the life together.|الحفل wedding، أما marriage فهو الحياة الزوجية.
+fix|decade|They have lived here for two [decade].|decades|More than one takes "s".|مع الجمع نقول decades.
+fix|eventually|I'm not sure yet. [Eventually] I will come.|Maybe/Perhaps/Possibly|"Eventually" means "in the end", not "maybe".|كلمة eventually تعني في النهاية وليس ربما.
+fix|sick|He [is sick] since Monday.|has been sick/has been ill|With "since", use "has been".|مع since نستخدم has been.
+fix|lock|I can't open the door. It is [closed with key].|locked|Closed with a key = locked.|الباب المغلق بالمفتاح نقول عنه locked.
+fix|broken|I can't call you. My phone is [break].|broken|After "is", use the adjective "broken".|بعد is نستخدم الصفة broken.
+fix|highly|I am [highly tired] today.|very tired/so tired/really tired/extremely tired|Use "highly" with words like "respected", not with feelings.|لا نستخدم highly مع المشاعر بل very.
+choose|favor|Can you [] me a favor?|do/make/get|Do someone a favor.|نقول do me a favor.
+choose|advantage|[] advantage of the good weather.|Take/Make/Get|Take advantage of something.|نقول take advantage of.
+choose|conversation|I [] a long conversation with my aunt.|had/did/spoke|We have a conversation.|نقول have a conversation.
+choose|reaction|What was her reaction [] the news?|to/on/for|A reaction to something.|نقول reaction to.
+choose|smile|She smiled [] me.|at/to/for|Smile at someone.|نقول smile at.
+choose|profit|The shop [] a small profit this year.|made/did/won|We make a profit.|نقول make a profit.
+choose|taste|This soup [] good.|tastes/is tasting/taste|Say "it tastes good", without -ing.|نقول tastes good دون ing.
+choose|budget|We are [] a tight budget.|on/in/at|On a budget.|نقول on a budget.
+choose|border|They showed their passports at the [].|border/limit/edge|The line between two countries is a border.|الخط بين بلدين اسمه border.
+choose|license|You need a driving [].|license/permission/agreement|The card for driving is a license.|رخصة القيادة اسمها driving license.
+choose|object|Nobody objected [] the plan.|to/on/from|Object to something.|نقول object to.
+choose|duty|The guard was [] duty all night.|on/in/at|On duty.|نقول on duty.
+choose|stress|She is [] a lot of stress.|under/on/below|Under stress.|نقول under stress.
+choose|victim|He was a victim [] the storm.|of/from/by|A victim of something.|نقول victim of.
+fix|prefer|I [prefer tea than] coffee.|prefer tea to|Prefer one thing to another.|نقول prefer ثم الشيء ثم to وليس than.
+fix|everybody|Everybody [love] my aunt's bread.|loves|"Everybody" takes a singular verb.|كلمة everybody يأتي معها فعل مفرد.
+fix|rain|Take an umbrella; it [is rain] now.|is raining|"Rain" is the verb here: it is raining.|نقول it is raining.
+fix|progress|You have made [a good progress].|good progress|"Progress" has no "a" and no plural.|كلمة progress لا تُجمع ولا تأخذ a.
+fix|actual|I was a cook before. My [actual] job is in a bank.|current/present/new|"Actual" means "real", not "now".|كلمة actual تعني فعلي وليس حاليًا.
+fix|encourage|My teacher encouraged me [writing].|to write|Encourage + person + to + verb.|نقول encourage ثم الشخص ثم to والفعل.
+fix|twice|I brush my teeth [two time] a day.|twice/two times|Two times = twice.|كلمة twice تعني مرتين.
+fix|accident|He [did an accident] last week.|had an accident/had a car accident/was in an accident|We have an accident.|نقول have an accident.
+fix|intend|I [intend finish] this book tonight.|intend to finish/intend finishing|Intend + to + verb.|بعد intend نقول to ثم الفعل.
+fix|famous|Rome is [famous with] its old buildings.|famous for|Famous for something.|نقول famous for.
+fix|respond|He didn't [respond my] message.|respond to my/reply to my/answer my|Respond to something; answer something.|نقول respond to لكن answer دون to.
+fix|whom|The woman [whom lives] next door is a nurse.|who lives/that lives|"Who" does the action; "whom" receives it.|كلمة who للفاعل و whom للمفعول به.
+fix|healthy|Fruit is good for [your healthy].|your health/health|"Health" is the noun; "healthy" is the adjective.|كلمة health اسم و healthy صفة.
+fix|exercise|I [make exercise] every morning.|exercise/do exercise/do exercises/do some exercise/get some exercise|We do exercise.|نقول do exercise وليس make.
+fix|email|Please [email to me] the photo.|email me/send me|Email someone something.|نقول email me دون to.
+fix|survive|Two people [survived from] the crash.|survived|"Survive" needs no "from" here.|الفعل survive لا يأتي بعده from هنا.
+choose|invite|They invited us [] dinner.|to/at/in|Invite someone to something.|نقول invite ثم الشخص ثم to.
+choose|argument|They had an argument [] money.|about/from/to|An argument about something.|نقول argument about.
+choose|responsibility|The dishes are my [].|responsibility/responsible/response|After "my", use the noun.|بعد my يأتي الاسم responsibility.
+choose|temperature|The nurse [] my temperature.|took/caught/did|We take someone's temperature.|نقول take my temperature.
+choose|expert|She is an expert [] old coins.|on/of/to|An expert on or in something.|نقول expert on أو in.
+choose|strength|Swimming gave her back her [].|strength/strong/strongly|"Strength" is the noun.|كلمة strength اسم و strong صفة.
+choose|length|What is the [] of the table?|length/long/longer|"Length" is the noun.|كلمة length اسم و long صفة.
+choose|variety|The market sells a [] variety of fruit.|wide/tall/long|A wide variety.|نقول a wide variety.
+choose|faith|She has complete faith [] her doctor.|in/on/to|Faith in someone.|نقول faith in.
+choose|glass|He wears [] to read.|glasses/a glass/glass|You wear glasses; you drink from a glass.|النظارة glasses دائمًا جمع، والكأس glass.
+choose|prison|The thief was sent [] prison.|to/in/at|Send someone to prison.|نقول send to prison.
+choose|hire|The café [] two new waiters.|hired/rented/bought|We hire people for a job; we rent a house.|نقول hire للموظف و rent للبيت.
+choose|escape|A monkey escaped [] the zoo.|from/of/by|Escape from a place.|نقول escape from.
+fix|belong|This jacket [is belong] to me.|belongs|"Belong" is a verb: it belongs to me.|كلمة belong فعل فلا يسبقها is.
+fix|proud|I am [proud from] you.|proud of|Proud of someone.|نقول proud of وليس from.
+fix|dinner|We [have the dinner] at seven.|have dinner/eat dinner|Meals take no "the".|الوجبات لا تأخذ the.
+fix|television|I saw the match [in the television].|on television/on TV/on the television|On television.|نقول on television.
+fix|remind|This song [remembers me of] my school days.|reminds me of|A thing reminds you; you remember.|كلمة remind تعني يذكّر و remember تعني يتذكر.
+fix|somebody|[Somebody are] at the door.|Somebody is/Someone is|"Somebody" takes a singular verb.|كلمة somebody يأتي معها فعل مفرد.
+fix|graduate|She [graduated the university] in June.|graduated from university/graduated from the university|Graduate from a school.|نقول graduate from.
+fix|deny|He [denied to take] the money.|denied taking/denied that he took|Deny + -ing.|بعد deny يأتي الفعل مع ing.
+fix|holiday|We are [in holiday] this week.|on holiday/on vacation|On holiday.|نقول on holiday.
+fix|aware|Are you [aware from] the danger?|aware of|Aware of something.|نقول aware of.
+fix|herself|Nobody helped her. She made it [by self].|by herself/herself|By herself = alone.|نقول by herself بمعنى وحدها.
+fix|repeat|I didn't hear you. Could you [repeat again]?|repeat that/repeat it/say that again/say it again|"Repeat" already means "say again".|كلمة repeat تعني القول مرة أخرى فلا نضيف again.
+fix|nor|She doesn't smoke, [nor she drinks].|nor does she drink|After "nor", put "does" before the subject.|بعد nor نقدّم does على الفاعل.
+fix|birthday|[When your birthday is]?|When is your birthday/When's your birthday|In a question, "is" comes before the subject.|في السؤال تأتي is قبل الفاعل.
+fix|dangerous|Driving fast is [danger].|dangerous/very dangerous|"Dangerous" is the adjective.|كلمة dangerous صفة و danger اسم.
+fix|extremely|It is [extreme hot] today.|extremely hot/very hot|Before an adjective, use "extremely".|قبل الصفة نستخدم extremely.
+choose|birth|She [] birth to a girl last night.|gave/did/made|Give birth to a baby.|نقول give birth to.
+choose|blame|Don't blame me [] the mistake.|for/at/of|Blame someone for something.|نقول blame ثم الشخص ثم for.
+choose|transport|The city has good [] transport.|public/general/common|Buses and trains are public transport.|النقل العام public transport.
+choose|failure|His first business was a [].|failure/fail/failed|After "a", use the noun.|بعد a يأتي الاسم failure.
+choose|contribute|Everyone contributed [] the gift.|to/on/at|Contribute to something.|نقول contribute to.
+choose|advance|Please book your seats [] advance.|in/on/by|In advance = before the time.|نقول in advance بمعنى مقدمًا.
+choose|guest|We have a [] for dinner tonight.|guest/guess/gust|A guest visits you; to guess is to give an answer you are not sure of.|كلمة guest تعني ضيف و guess تعني يخمّن.
+choose|alternative|Is there an alternative [] flying?|to/of/from|An alternative to something.|نقول alternative to.
+choose|appearance|Don't judge people by their [].|appearance/appear/appeared|After "their", use the noun.|بعد their يأتي الاسم appearance.
+choose|approve|My father didn't approve [] the plan.|of/at/to|Approve of something.|نقول approve of.
+fix|busy|I [have busy] this morning.|am busy|"Busy" is an adjective: be busy.|كلمة busy صفة فنقول am busy.
+fix|medicine|You should [eat this medicine] twice a day.|take this medicine|We take medicine.|نقول take medicine.
+fix|excited|I am [exciting] about the trip.|excited/very excited|You are excited; the trip is exciting.|الشخص excited والرحلة exciting.
+fix|yours|Is this coat [your]?|yours|With no noun after it, say "yours".|إذا لم يأت بعدها اسم نقول yours.
+fix|neither|Neither of the houses [doesn't have] a garden.|has/have|"Neither" is already negative.|كلمة neither تفيد النفي فلا نضيف not.
+fix|scare|My son is [scared from] the dark.|scared of|Scared of something.|نقول scared of وليس from.
+fix|afternoon|[In this afternoon], we are going out.|This afternoon|"This afternoon" takes no preposition.|لا نضع حرف جر قبل this afternoon.
+fix|wash|I [washed my teeth] before bed.|brushed my teeth/cleaned my teeth|We brush our teeth.|نقول brush my teeth.
+fix|newspaper|I read the story [on the newspaper].|in the newspaper/in a newspaper|In the newspaper, but on the internet.|نقول in the newspaper لكن on the internet.
+fix|software|This [software are] free.|software is|"Software" has no plural and takes "is".|كلمة software لا تُجمع ويأتي معها is.
+fix|museum|We [went the museum] on Sunday.|went to the museum/visited the museum|Go to a place; visit a place.|نقول go to لكن visit دون to.
+fix|alive|The cat caught [an alive bird].|a live bird/a living bird|"Alive" never comes before a noun.|لا تأتي alive قبل الاسم بل live.
+fix|unique|This is [an unique] ring.|a unique|"Unique" starts with the sound "yoo", so use "a".|تبدأ unique بصوت yoo فنستخدم a.
+fix|lay|I was tired, so I [laid down] on the sofa.|lay down|The past of "lie down" is "lay down".|ماضي lie down هو lay down.
+fix|apartment|We live in [apartment] near the park.|an apartment|One apartment needs "an".|مع المفرد نقول an apartment.
+fix|somewhere|I can't find my keys [somewhere].|anywhere|With "not", use "anywhere".|مع النفي نستخدم anywhere.
+fix|beauty|What a [beauty] garden!|beautiful/lovely|Before a noun, use the adjective.|قبل الاسم نستخدم الصفة beautiful.
+fix|tend|I [tend waking] up early.|tend to wake|Tend + to + verb.|بعد tend نقول to ثم الفعل.
+choose|tea|I'd like a [] of tea, please.|cup/plate/piece|A cup of tea.|نقول a cup of tea.
+choose|mad|Are you mad [] me?|at/from/to|Mad at someone.|نقول mad at.
+choose|defeat|We [] the best team in the country.|defeated/won/gained|We defeat a team; we win a game.|نقول defeat للفريق و win للمباراة.
+choose|mess|Who [] this mess?|made/did/put|We make a mess.|نقول make a mess.
+choose|native|Arabic is my [] language.|native/natural/nature|Your first language is your native language.|اللغة الأم native language.
+choose|debt|He lost his job, and now he is [] debt.|in/on/at|In debt.|نقول in debt.
+choose|violence|There is too much [] in this film.|violence/violent/violently|After "much", use the noun.|بعد much يأتي الاسم violence.
+choose|painting|There is a painting [] the wall.|on/in/to|On the wall.|نقول on the wall.
+choose|threat|The storm is a threat [] small boats.|to/on/at|A threat to something.|نقول threat to.
+choose|emergency|Call this number [] an emergency.|in/on/at|In an emergency.|نقول in an emergency.
+fix|afraid|I am [afraid from] dogs.|afraid of|Afraid of something.|نقول afraid of وليس from.
+fix|participate|She [participated to] the race.|participated in/took part in|Participate in something.|نقول participate in.
+fix|consist|The meal [is consisted of] rice and fish.|consists of|"Consist of" takes no "is".|نقول consists of دون is.
+fix|clothes|I bought [a new clothes].|new clothes/some new clothes|"Clothes" is always plural.|كلمة clothes جمع دائمًا.
+fix|tired|I [have tired] today.|am tired/feel tired|"Tired" is an adjective: be tired.|كلمة tired صفة فنقول am tired.
+fix|tooth|The baby has two new [tooths].|teeth|One tooth, two teeth.|جمع tooth هو teeth.
+fix|closer|Come [more closer], please.|closer/nearer|"Closer" already means "more close".|كلمة closer فيها معنى المقارنة فلا نضيف more.
+fix|anywhere|I [didn't go nowhere] last weekend.|didn't go anywhere/went nowhere|Use only one negative.|نستخدم نفيًا واحدًا فقط.
+fix|honest|She is [a honest] person.|an honest|The "h" is silent, so use "an".|حرف h لا يُنطق في honest فنستخدم an.
+fix|plenty|Don't run; we have [plenty time].|plenty of time|Plenty of something.|نقول plenty of.
+fix|useful|Your advice was very [usefull].|useful|One "l" at the end: useful.|تنتهي useful بحرف l واحد.
+fix|inform|Please [inform to us] if you move.|inform us/tell us|Inform someone, with no "to".|نقول inform us دون to.
+fix|terrible|The food was [very terrible].|terrible/really terrible/absolutely terrible/very bad|"Terrible" already means "very bad".|كلمة terrible تعني سيئ جدًا فلا نضيف very.
+fix|invest|He [invested his money on] a farm.|invested his money in|Invest in something.|نقول invest in.
+fix|divide|She divided the cake [on] four pieces.|into|Divide into parts.|نقول divide into.
+fix|equal|One dollar is [equal] 100 cents.|equal to|Equal to something.|نقول equal to.
+choose|convince|He convinced me [] buy the car.|to/for/of|Convince + person + to + verb.|نقول convince ثم الشخص ثم to والفعل.
+choose|knock|Someone is knocking [] the door.|on/to/in|Knock on (or at) the door.|نقول knock on the door.
+choose|prize|She [] first prize.|won/beat/gained|We win a prize.|نقول win a prize.
+choose|possibility|There is a [] of snow tonight.|possibility/possible/possibly|After "a", use the noun.|بعد a يأتي الاسم possibility.
+choose|journey|Have a good []!|journey/travel/go|"A travel" is wrong; say "a journey" or "a trip".|لا نقول a travel بل a journey أو a trip.
+choose|talent|She has a talent [] drawing.|for/of/on|A talent for something.|نقول talent for.
+choose|error|I [] an error in my report.|made/did/took|We make an error.|نقول make an error.
+choose|delay|There is a two-hour [] at the airport.|delay/late/later|"Delay" is the noun; "late" is the adjective.|كلمة delay اسم و late صفة.
+choose|protest|They are protesting [] the new tax.|against/from/to|Protest against something.|نقول protest against.
+choose|improvement|There is a big improvement [] your writing.|in/to/at|An improvement in something.|نقول improvement in.
+choose|sugar|Do you [] sugar in your coffee?|take/make/do|We take sugar in tea or coffee.|نقول take sugar.
+choose|instance|I love fruit, [] instance figs.|for/as/by|For instance = for example.|نقول for instance بمعنى مثلًا.

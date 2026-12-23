@@ -139,7 +139,7 @@ describe('pack test', () => {
 
 describe('usage practice', () => {
   it('accepts every listed answer and refuses the mistake', () => {
-    expect(usage.length).toBeGreaterThan(200);
+    expect(usage.length).toBeGreaterThan(400);
     for (const u of usage) {
       const p = usageParts(u);
       if (u.kind === 'fix') {
@@ -151,8 +151,8 @@ describe('usage practice', () => {
       } else expect([...usageOptions(u)].sort()).toEqual([...u.answers].sort());
     }
   });
-  it('covers every one of the first ten packs', () => {
-    for (let p = 1; p <= 10; p++) expect(usage.filter((u) => Math.ceil(u.rank / 100) === p).length, `pack ${p}`).toBeGreaterThan(10);
+  it('covers every pack with hand-written cards', () => {
+    for (let p = 1; p <= 18; p++) expect(usage.filter((u) => Math.ceil(u.rank / 100) === p).length, `pack ${p}`).toBeGreaterThan(10);
   });
   it('asks only about words the learner has met, and brings misses back', () => {
     const w = emptyWords();

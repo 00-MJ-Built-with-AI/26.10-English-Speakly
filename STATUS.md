@@ -174,8 +174,10 @@
 - Fast session (`/words/learn`, `/words/review`): up to 15 reviews mixed with up to 10 new words, typed straight into
   the gap; a missed word comes back 4 cards later; every answer is saved at once. It replaced the old
   learn-then-multiple-choice flow.
-- Using words (`/words/usage`): 244 hand-written items (fix the mistake, choose the right word) on common mistakes of
+- Using words (`/words/usage`): 469 hand-written items for words 1-1,800 (fix the mistake, choose the right word) on common mistakes of
   Arabic speakers, with English and Arabic reasons, for words already met (`scripts/words-src/usage.txt`).
+- "Often used with" phrases for words 1-1,800 are cleaned and live in `scripts/words-src/partners.txt` (edit there, then
+  run `node scripts/build-words.mjs`). Words 1,801-5,000 still show the automatic phrases.
 - Words page: one Continue button (`nextStep`: reviews and new words, usage once a day, pack test); packs, other
   practice and settings are folded away. Today has one Words item. 89 tests.
 

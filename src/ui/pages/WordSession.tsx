@@ -498,7 +498,7 @@ export function UsagePractice() {
         <h1>{total ? 'Practice done' : 'Nothing to practice yet'}</h1>
         <div className="card stack">
           <p style={{ margin: 0 }}>
-            {total ? `${right} of ${total} right the first time. The ones you missed come back tomorrow.` : 'These exercises use the first 1,000 words, once you have met them. Learn a few more words first.'}
+            {total ? `${right} of ${total} right the first time. The ones you missed come back tomorrow.` : 'These exercises use the first 1,800 words, once you have met them. Learn a few more words first.'}
           </p>
           <ContinueButton />
         </div>
